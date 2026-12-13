@@ -5915,8 +5915,8 @@
       "usableMemoryGB": 119,
       "bandwidthGBs": 300,
       "priceUSD": null,
-      "comingSoon": true,
-      "priceNote": "June 2026 — announced June 1 at Computex 2026, no MSRP yet; OEM systems (Microsoft, Dell, HP, ASUS, Lenovo, MSI) expected later in 2026, with 30+ laptops and 10+ desktops in the first wave. Same core platform as the DGX Spark (GB10) minus its ConnectX-7 networking: 20-core Arm CPU (10× Cortex-X925 + 10× Cortex-A725, up to 4.1 GHz), Blackwell GPU with 6,144 shader cores, up to 128 GB unified memory @ 300 GB/s (the ~300 GB/s is the unified LPDDR5X memory bandwidth that limits token generation; the 600 GB/s quoted in some spec tables is the NVLink-C2C CPU↔GPU interconnect inside the package, a different metric — not memory bandwidth), Windows-first with the full RTX stack. Fill in priceUSD / tps / pp and drop the comingSoon flag once OEM listings and review benchmarks land. (nvidia.com/en-us/products/rtx-spark, techpowerup.com hands-on 2026-08-04: 307 GB/s @ 9600 MT/s; tomshardware.com, storagereview.com, nvidianews.nvidia.com, 2026-06).",
+      "catalogStatus": "launched-unverified",
+      "priceNote": "NVIDIA announced the Windows laptop-family launch on October 16, 2026. Microsoft US lists one Surface Laptop Ultra with 128 GB of memory and 1 TB of storage. Its listed price, the lower starting price and destination-specific delivery estimates are not verified regional checkout terms for this catalog entry. Usable memory is estimated at 119 GB. The 300 GB/s specification describes memory bandwidth. It does not describe the NVLink-C2C interconnect rate or measured Windows performance.",
       "tps": {
         "8b": null,
         "14b": null,
@@ -5936,16 +5936,16 @@
       "idleW": null,
       "activeW": null,
       "pros": [
-        "DGX Spark-class capacity (128 GB unified) in Windows PCs you can buy off the shelf",
+        "Up to 128 GB unified memory in the Windows laptop family",
         "300 GB/s unified memory — slightly ahead of the GB10 desktops' 273 GB/s on paper",
         "30+ laptops and 10+ desktops announced (Microsoft, Dell, HP, ASUS, Lenovo, MSI)"
       ],
       "cons": [
-        "Not shipping yet — no pricing and no measured local-LLM numbers",
+        "No verified regional checkout or measured local-LLM results for this 128 GB entry",
         "No ConnectX-7, so the DGX Spark multi-box cluster path doesn't carry over",
         "Windows-on-Arm llama.cpp / vLLM support is unproven on this stack"
       ],
-      "tagline": "Coming soon — DGX Spark silicon in Windows laptops and desktops, announced at Computex 2026.",
+      "tagline": "RTX Spark Windows laptops launched October 16, 2026. Regional availability and Windows benchmarks are unverified for this 128 GB entry.",
       "pp": {
         "8b": null,
         "14b": null,
@@ -5962,7 +5962,7 @@
       },
       "softwareStack": "Windows on Arm + CUDA",
       "softwareMaturity": 2,
-      "softwareNote": "Pre-release. NVIDIA pitches it as turning Windows into an 'agentic AI OS', but Windows-on-Arm CUDA tooling for llama.cpp / vLLM is unproven — the Linux-based DGX Spark (same GB10-class silicon) is the best proxy for what it will run.",
+      "softwareNote": "No exact Windows-on-Arm model, quant and runtime setup is verified for this 128 GB entry. Linux DGX Spark results do not establish Windows performance.",
       "extensibility": 1,
       "extensibilityNote": "Sealed OEM laptops and small-form desktops; unlike the DGX Spark family there's no ConnectX-7 fabric, so no official multi-box cluster path.",
       "tflopsFP16": null,
