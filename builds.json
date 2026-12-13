@@ -791,7 +791,6 @@
       "pros": [
         "Fusion Architecture 18C CPU / 40C GPU — 4× peak GPU compute vs M4 Max for AI",
         "614 GB/s bandwidth — biggest jump in the M-laptop line, 70 B Q4 at ~14 t/s",
-        "Current-gen MoE on MLX — Qwen3.6-35B-A3B Q4 at ~131 t/s (verified, omlx.ai)",
         "2 TB base SSD; portable 64-128 GB UMA for 'travel with frontier models'"
       ],
       "cons": [
@@ -842,19 +841,6 @@
       "topsINT8": 38,
       "benchmarks": [
         {
-          "modelId": "qwen3-6-35b-a3b-moe",
-          "quant": "Q4_K_M",
-          "engine": "MLX",
-          "concurrency": 1,
-          "ctxTokens": 4096,
-          "decodeTps": 131,
-          "prefillTps": 3850,
-          "status": "verified",
-          "source": "https://omlx.ai/benchmarks/oykgm8sq",
-          "measuredOn": "2026-06-15",
-          "note": "Same M5 Max SoC and 614 GB/s bandwidth as 128 GB SKU; identical decode speed for models that fit."
-        },
-        {
           "modelId": "qwen3-5-122b-a10b-moe",
           "quant": "Q4_K_M",
           "fits": false,
@@ -865,19 +851,6 @@
           "quant": "Q4_K_M",
           "fits": false,
           "reason": "needs ~192 GB at Q4_K_M; this build has only 54 GB usable"
-        },
-        {
-          "modelId": "qwen3-6-27b-dense",
-          "quant": "Q4_K_M",
-          "engine": "MLX",
-          "concurrency": 1,
-          "ctxTokens": 4096,
-          "decodeTps": 32.1,
-          "prefillTps": 821.5,
-          "status": "verified",
-          "source": "https://omlx.ai/benchmarks/qcthk3k3",
-          "measuredOn": "2026-06-15",
-          "note": "Same M5 Max SoC and 614 GB/s bandwidth as 128 GB SKU; identical decode speed for models that fit."
         }
       ]
     },
