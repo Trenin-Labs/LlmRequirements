@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft-07/schema#",
   "_description": "LLM model catalog with ratings and VRAM requirements. See README.md for schema.",
   "_lastUpdated": "2026-11-08",
-  "_count": 79,
+  "_count": 111,
   "models": [
     {
       "id": "lfm3-1-7b",
@@ -3642,6 +3642,1535 @@
         "aime": null
       },
       "benchmarkNotes": "Moonshot reports GPQA-Diamond 94.2 for Kimi K3.1 Pro at reasoning effort max, temperature 1.0 and top-p 0.95. This is publisher evaluation evidence, not an independent local run or a hardware throughput measurement. Terminal-Bench 4.0, SWE-Marathon v1.1, DeepSWE v1.1 and HLE-Full are retained under their published protocols rather than relabelled into older benchmark columns. Editorial ratings and a comparable overall ranking remain unqualified."
+    },
+    {
+      "id": "inkling-2-mini-26-4b-a3-4b-moe",
+      "name": "Inkling 2 Mini",
+      "family": "Thinking Machines",
+      "params": 26.4,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Thinking Machines Inkling 2 Mini",
+        "thinkingmachines/Inkling-2-Mini",
+        "Inkling-2-Mini"
+      ],
+      "blurb": "Inkling 2 Mini has 26.4B total and 3.4B active parameters. Three passes through the looped layers bring the effective active count to 5.4B. The RTX 5090 preset sets a 65,536-token window.",
+      "license": "Apache-2.0; see Thinking Machines model AUP",
+      "huggingface": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "sources": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c/README.md",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c/config.json",
+        "https://thinkingmachines.ai/model-acceptable-use-policy/",
+        "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/thinkingmachines--Inkling-2-Mini.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 3.4
+    },
+    {
+      "id": "inkling-2-small-594b-a17b-moe",
+      "name": "Inkling 2 Small",
+      "family": "Thinking Machines",
+      "params": 594,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Thinking Machines Inkling 2 Small",
+        "thinkingmachines/Inkling-2-Small",
+        "Inkling-2-Small",
+        "thinkingmachines/Inkling-2-Small-MXFP8",
+        "Inkling-2-Small-MXFP8"
+      ],
+      "blurb": "Thinking Machines specifies at least 500 GB of aggregate GPU memory for NVFP4 and 800 GB for MXFP8. These are different downloads.",
+      "license": "Apache-2.0; see Thinking Machines model AUP",
+      "huggingface": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+      "sources": [
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small/raw/885d78bfca61a7e9a498e33cfa7ad35850533b8c/README.md",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small/raw/885d78bfca61a7e9a498e33cfa7ad35850533b8c/config.json",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8/raw/14f2cb29a5d0f4c1fda8f645fa339e936c2147a2/README.md",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8/raw/14f2cb29a5d0f4c1fda8f645fa339e936c2147a2/config.json",
+        "https://thinkingmachines.ai/model-acceptable-use-policy/",
+        "https://thinkingmachines.ai/news/inkling-2-small/",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/thinkingmachines--Inkling-2-Small.json",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/thinkingmachines--Inkling-2-Small-MXFP8.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 17
+    },
+    {
+      "id": "mistral-large-4-1t-a52b-moe",
+      "name": "Mistral Large 4",
+      "family": "Mistral",
+      "params": 1000,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Le Chonk",
+        "Mistral Large 4 1T",
+        "mistralai/Mistral-Large-4-1T-A52B",
+        "Mistral-Large-4-1T-A52B"
+      ],
+      "blurb": "Mistral counts about 52B active parameters including the embedding and output layers, or 49B without them. The license includes separate terms for model hosting.",
+      "license": "Mistral Ecosystem Open-Weight License",
+      "huggingface": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+      "sources": [
+        "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/6c0166e17ab8a3d504ff1553804abec9fb0993dc/README.md",
+        "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/6c0166e17ab8a3d504ff1553804abec9fb0993dc/config.json",
+        "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/6c0166e17ab8a3d504ff1553804abec9fb0993dc/LICENSE",
+        "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/6c0166e17ab8a3d504ff1553804abec9fb0993dc/params.json",
+        "https://mistral.ai/news/mistral-large-4-oss/"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 52
+    },
+    {
+      "id": "amazon-ergo-1t1-a55b-moe",
+      "name": "Amazon Ergo",
+      "family": "Ergo",
+      "params": 1100,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Ergo 1.1T",
+        "Amazon-FMR/Ergo",
+        "Ergo"
+      ],
+      "blurb": "The 1,048,576-token context window and the maximum output of 131,072 tokens are separate limits. The MXFP4 files are not a GGUF memory estimate.",
+      "license": "Amazon Ergo Open-Weights License and Exhibit A",
+      "huggingface": "https://huggingface.co/Amazon-FMR/Ergo",
+      "sources": [
+        "https://huggingface.co/Amazon-FMR/Ergo/raw/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md",
+        "https://huggingface.co/Amazon-FMR/Ergo/raw/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/config.json",
+        "https://huggingface.co/Amazon-FMR/Ergo/raw/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/LICENSE.md",
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/docs/cookbook/autoregressive/Amazon/Ergo.mdx",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/docs/src/snippets/configs/amazon/ergo.jsx"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 55
+    },
+    {
+      "id": "aion-1-0-instruct-2-3b",
+      "name": "Aion 1.0 Instruct 2.3B",
+      "family": "Aion",
+      "params": 2.3,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 32.768,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "Aion Instruct",
+        "Microsoft Aion 1.0 Instruct",
+        "microsoft/Aion-1.0-Instruct-2.3B",
+        "Aion-1.0-Instruct-2.3B"
+      ],
+      "blurb": "Microsoft lists about 2.29B parameters and a 32K window. The Transformers example loads custom code. Review it before use.",
+      "license": "MIT",
+      "huggingface": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+      "sources": [
+        "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/raw/c29e95f3e7ad3df7f539aba7c362d3f654091563/README.md",
+        "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/raw/c29e95f3e7ad3df7f539aba7c362d3f654091563/config.json",
+        "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/raw/c29e95f3e7ad3df7f539aba7c362d3f654091563/LICENSE"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "mellum2-1-12b-a2-5b-instruct",
+      "name": "Mellum2.1 Instruct 12B",
+      "family": "JetBrains",
+      "params": 12,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Mellum 2.1 Instruct",
+        "JetBrains Mellum2.1 Instruct",
+        "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+        "Mellum2.1-12B-A2.5B-Instruct"
+      ],
+      "blurb": "JetBrains changed the post-training for this coding model. Its 131,072-token context is separate from the memory needed to serve it.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "sources": [
+        "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct/raw/f9626ec67e04619c0a7af7db7ee6c4aa576440a2/README.md",
+        "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct/raw/f9626ec67e04619c0a7af7db7ee6c4aa576440a2/config.json",
+        "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 2.5
+    },
+    {
+      "id": "wepocketmodel-1-0-2b",
+      "name": "WePocketModel 1.0 2B",
+      "family": "Tencent",
+      "params": 2.23,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense",
+        "vision"
+      ],
+      "aliases": [
+        "WePM 2B",
+        "Tencent WePocketModel 2B",
+        "tencent/WePocketModel1.0-2B",
+        "WePocketModel1.0-2B"
+      ],
+      "blurb": "WeChat AI lists 2.23B parameters for the complete checkpoint. Download the auxiliary heads as well as the backbone shards.",
+      "license": "Apache-2.0 with third-party notices",
+      "huggingface": "https://huggingface.co/tencent/WePocketModel1.0-2B",
+      "sources": [
+        "https://huggingface.co/tencent/WePocketModel1.0-2B/raw/68d8975772f76ea053ce9f696e47b185d51936b4/README.md",
+        "https://huggingface.co/tencent/WePocketModel1.0-2B/raw/68d8975772f76ea053ce9f696e47b185d51936b4/config.json",
+        "https://huggingface.co/tencent/WePocketModel1.0-2B/raw/68d8975772f76ea053ce9f696e47b185d51936b4/LICENSE.txt",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "wepocketmodel-1-0-4b",
+      "name": "WePocketModel 1.0 4B",
+      "family": "Tencent",
+      "params": 4,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense",
+        "vision"
+      ],
+      "aliases": [
+        "WePM 4B",
+        "Tencent WePocketModel 4B",
+        "tencent/WePocketModel1.0-4B",
+        "WePocketModel1.0-4B"
+      ],
+      "blurb": "The 4B label identifies the model class. The project recommends 16 GB of GPU memory for CUDA or 24 GiB of system memory for CPU inference.",
+      "license": "Apache-2.0 with third-party notices",
+      "huggingface": "https://huggingface.co/tencent/WePocketModel1.0-4B",
+      "sources": [
+        "https://huggingface.co/tencent/WePocketModel1.0-4B/raw/d57517468ff546df8cb9c6da5c76319810d3523b/README.md",
+        "https://huggingface.co/tencent/WePocketModel1.0-4B/raw/d57517468ff546df8cb9c6da5c76319810d3523b/config.json",
+        "https://huggingface.co/tencent/WePocketModel1.0-4B/raw/d57517468ff546df8cb9c6da5c76319810d3523b/LICENSE.txt",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "flint-v1-1-39-8b-a2-5b-moe",
+      "name": "Flint 1.1",
+      "family": "Flint",
+      "params": 39.8,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Recursive Flint 1.1",
+        "Flint 40B v1.1",
+        "RecursiveSI/flint-v1.1",
+        "flint-v1.1"
+      ],
+      "blurb": "Recursive lists about 2.5B active parameters including the output head. Its SGLang kit includes a separate launch script for a single H200.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "sources": [
+        "https://huggingface.co/RecursiveSI/flint-v1.1/raw/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/README.md",
+        "https://huggingface.co/RecursiveSI/flint-v1.1/raw/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/config.json",
+        "https://huggingface.co/RecursiveSI/flint-v1.1/raw/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/LICENSE",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 2.5
+    },
+    {
+      "id": "arete-27b",
+      "name": "Arete 27B",
+      "family": "Arete",
+      "params": 27,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "Nous Arete 27B",
+        "NousResearch/Arete-27B",
+        "Arete-27B"
+      ],
+      "blurb": "Nous Research post-trained this model on Qwen3.8-27B. The 64K training length is not a measured serving limit.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/NousResearch/Arete-27B",
+      "sources": [
+        "https://huggingface.co/NousResearch/Arete-27B/raw/108f0afbdcfaa1ceeda4a635004304dfff6d4da2/README.md",
+        "https://huggingface.co/NousResearch/Arete-27B/raw/108f0afbdcfaa1ceeda4a635004304dfff6d4da2/config.json",
+        "https://huggingface.co/NousResearch/Arete-27B/raw/108f0afbdcfaa1ceeda4a635004304dfff6d4da2/LICENSE",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "nemotron-labs-sigma-3b-instruct",
+      "name": "Nemotron Labs Sigma 3B Instruct",
+      "family": "Nemotron",
+      "params": 3,
+      "type": "diffusion",
+      "modality": "text",
+      "contextK": 8.192,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "diffusion"
+      ],
+      "aliases": [
+        "Sigma 3B Instruct",
+        "nvidia/Nemotron-Labs-Sigma-3B-instruct",
+        "Nemotron-Labs-Sigma-3B-instruct"
+      ],
+      "blurb": "This diffusion language model has an 8,192-token budget for prompt and response together. The example uses PyTorch and custom Transformers code.",
+      "license": "NVIDIA Nemotron Open Model License",
+      "huggingface": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct",
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct/raw/82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30/README.md",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct/raw/82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30/config.json",
+        "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "nemotron-labs-sigma-8b-instruct",
+      "name": "Nemotron Labs Sigma 8B Instruct",
+      "family": "Nemotron",
+      "params": 8,
+      "type": "diffusion",
+      "modality": "text",
+      "contextK": 8.192,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "diffusion"
+      ],
+      "aliases": [
+        "Sigma 8B Instruct",
+        "nvidia/Nemotron-Labs-Sigma-8B-instruct",
+        "Nemotron-Labs-Sigma-8B-instruct"
+      ],
+      "blurb": "This diffusion language model has an 8,192-token budget for prompt and response together. The example uses PyTorch and custom Transformers code.",
+      "license": "NVIDIA Nemotron Open Model License",
+      "huggingface": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct",
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/raw/cd032e1bb5e3890d285b0e30ea189ebd1f889f12/README.md",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/raw/cd032e1bb5e3890d285b0e30ea189ebd1f889f12/config.json",
+        "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "gigachat4-37b-a4b-moe",
+      "name": "GigaChat 4 37B-A4B",
+      "family": "GigaChat",
+      "params": 37,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "GigaChat4 37B",
+        "ai-sage/GigaChat4-37B-A4B",
+        "GigaChat4-37B-A4B"
+      ],
+      "blurb": "The FP8 example uses one 80 GB H100. The license excludes commercial use, including generating outputs for a commercial purpose.",
+      "license": "Noncommercial License 1.0",
+      "huggingface": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+      "sources": [
+        "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/1b4ca599016ae8171b67e288811146219c93eea7/README.md",
+        "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/1b4ca599016ae8171b67e288811146219c93eea7/config.json",
+        "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/1b4ca599016ae8171b67e288811146219c93eea7/LICENSE.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 4
+    },
+    {
+      "id": "gigachat4-708b-a41b-moe",
+      "name": "GigaChat 4 708B-A41B",
+      "family": "GigaChat",
+      "params": 708,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "GigaChat4 708B",
+        "ai-sage/GigaChat4-708B-A41B",
+        "GigaChat4-708B-A41B"
+      ],
+      "blurb": "The FP8 example uses two nodes with eight H100 GPUs each. The 37B release has different license terms.",
+      "license": "MIT",
+      "huggingface": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "sources": [
+        "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/4606462222c96128c055763cebb5285a99c8f0e2/README.md",
+        "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/4606462222c96128c055763cebb5285a99c8f0e2/config.json",
+        "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/4606462222c96128c055763cebb5285a99c8f0e2/LICENSE.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 41
+    },
+    {
+      "id": "ling-3-2-air-124b-a5-5b-moe",
+      "name": "Ling 3.2 Air",
+      "family": "Ling",
+      "params": 124,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Ling 3.2 Air 124B",
+        "inclusionAI/Ling-3.2-air",
+        "Ling-3.2-air"
+      ],
+      "blurb": "The published SGLang example sets 262,144 tokens on four 141 GB GPUs and enables NEXTN. A matching single-card result is not established by that example.",
+      "license": "MIT",
+      "huggingface": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "sources": [
+        "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b/README.md",
+        "https://huggingface.co/inclusionAI/Ling-3.2-air/raw/d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 5.5
+    },
+    {
+      "id": "ling-3-2-flash-560b-a25b-moe",
+      "name": "Ling 3.2 Flash",
+      "family": "Ling",
+      "params": 560,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Ling 3.2 Flash 560B",
+        "inclusionAI/Ling-3.2-flash",
+        "Ling-3.2-flash"
+      ],
+      "blurb": "The default config specifies 262,144 positions. The 1,048,576-token SGLang example requires a YaRN override and eight 141 GB GPUs in the H200 configuration.",
+      "license": "MIT",
+      "huggingface": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "sources": [
+        "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+        "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/e3042e5f03c61d012b1574a0956bb03b16f464fc/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 25
+    },
+    {
+      "id": "tencent-hy4-770b-moe",
+      "name": "Tencent Hy4 770B",
+      "family": "Tencent",
+      "params": 770,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Hy4 770B final",
+        "Hunyuan Hy4 release",
+        "tencent/Hy4",
+        "tencent/Hy4-FP8",
+        "Hy4-FP8"
+      ],
+      "blurb": "Hy4 uses a 770B language backbone with 49B active per token. The SGLang preset for eight H200 GPUs selects the FP8 checkpoint, not Hy4 Preview.",
+      "license": "Tencent Hy License 1.0 (MaaS conditions)",
+      "huggingface": "https://huggingface.co/tencent/Hy4",
+      "sources": [
+        "https://huggingface.co/tencent/Hy4/raw/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md",
+        "https://huggingface.co/tencent/Hy4/raw/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/config.json",
+        "https://huggingface.co/tencent/Hy4/raw/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/LICENSE",
+        "https://huggingface.co/tencent/Hy4-FP8/raw/78037597c0ed338334957bd94f881f6853cf5dc5/README.md",
+        "https://huggingface.co/tencent/Hy4-FP8/raw/78037597c0ed338334957bd94f881f6853cf5dc5/config.json",
+        "https://huggingface.co/tencent/Hy4-FP8/raw/78037597c0ed338334957bd94f881f6853cf5dc5/LICENSE",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/tencent--Hy4-FP8.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 49
+    },
+    {
+      "id": "tencent-hy4-flash-220b-moe",
+      "name": "Tencent Hy4 Flash",
+      "family": "Tencent",
+      "params": 220,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Hunyuan Hy4 Flash",
+        "Hy4 Flash 220B",
+        "tencent/Hy4-flash",
+        "Hy4-flash",
+        "tencent/Hy4-flash-FP8",
+        "Hy4-flash-FP8"
+      ],
+      "blurb": "The 220B total includes 64B Engram parameters. The FP8 example for four H200 GPUs is not a setup for the larger Hy4 checkpoint.",
+      "license": "Tencent Hy License 1.0 (MaaS conditions)",
+      "huggingface": "https://huggingface.co/tencent/Hy4-flash",
+      "sources": [
+        "https://huggingface.co/tencent/Hy4-flash/raw/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md",
+        "https://huggingface.co/tencent/Hy4-flash/raw/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/config.json",
+        "https://huggingface.co/tencent/Hy4-flash/raw/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/LICENSE",
+        "https://huggingface.co/tencent/Hy4-flash-FP8/raw/8ae0de2741c06143d5f6132f980c52cc46abf287/README.md",
+        "https://huggingface.co/tencent/Hy4-flash-FP8/raw/8ae0de2741c06143d5f6132f980c52cc46abf287/config.json",
+        "https://huggingface.co/tencent/Hy4-flash-FP8/raw/8ae0de2741c06143d5f6132f980c52cc46abf287/LICENSE",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/tencent--Hy4-flash-FP8.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 12
+    },
+    {
+      "id": "sarvam-105b-1711",
+      "name": "Sarvam 105B 1711",
+      "family": "Sarvam",
+      "params": 105,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 163.84,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Sarvam 105B-1711 NVFP4",
+        "sarvamai/sarvam-105b-1711",
+        "sarvam-105b-1711"
+      ],
+      "blurb": "The vLLM 0.33.0 examples set 131,072 tokens. The separate RTX PRO 6000 Blackwell test used 50K context, not that launch setting.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/sarvamai/sarvam-105b-1711",
+      "sources": [
+        "https://huggingface.co/sarvamai/sarvam-105b-1711/raw/e8a53d10330aa07c4ac007a9c3cb21524f0639e2/README.md",
+        "https://huggingface.co/sarvamai/sarvam-105b-1711/raw/e8a53d10330aa07c4ac007a9c3cb21524f0639e2/config.json",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 10.3
+    },
+    {
+      "id": "ernie-5-5-flash-preview-280b-moe",
+      "name": "ERNIE 5.5 Flash Preview",
+      "family": "ERNIE",
+      "params": 280,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Baidu ERNIE 5.5 Flash Preview",
+        "baidu/ERNIE-5.5-Flash-Preview",
+        "ERNIE-5.5-Flash-Preview"
+      ],
+      "blurb": "This text model has a 1,048,576-token context limit. The example commands set 131,072 tokens and use DSpark.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "sources": [
+        "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/32b76b6af10728554292bfc0f53e5dbb827109b4/README.md",
+        "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/32b76b6af10728554292bfc0f53e5dbb827109b4/config.json",
+        "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/32b76b6af10728554292bfc0f53e5dbb827109b4/LICENSE",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 14
+    },
+    {
+      "id": "nemotron-3-5-super-vl-120b-a12b-moe",
+      "name": "Nemotron 3.5 Super VL 120B-A12B",
+      "family": "Nemotron",
+      "params": 120,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "NVIDIA Nemotron 3.5 Super VL",
+        "Nemotron 3.5 Super-VL",
+        "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+        "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+        "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
+        "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
+      ],
+      "blurb": "The vision model accepts text, images and sampled video frames. The single DGX Spark SGLang example uses NVFP4 rather than the BF16 download.",
+      "license": "OpenMDW-1.1",
+      "huggingface": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/raw/fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/raw/fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe/config.json",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/raw/ae1368329b1fc76b71534c5d04b87b35d9cc6e15/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/raw/ae1368329b1fc76b71534c5d04b87b35d9cc6e15/config.json",
+        "https://raw.githubusercontent.com/OpenMDW/OpenMDW/main/1.1/LICENSE.OpenMDW-1.1",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16.json",
+        "https://raw.githubusercontent.com/sgl-project/sglang/ee864f1505004e4e79c765a008f57052fd410a30/python/sglang/cli/_commands/nvidia--NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 12
+    },
+    {
+      "id": "lfm3-vl-2b",
+      "name": "LFM3 VL 2B",
+      "family": "LiquidAI",
+      "params": 1.92,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 128.0,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense",
+        "vision"
+      ],
+      "aliases": [
+        "Liquid LFM3 VL 2B",
+        "LiquidAI/LFM3-VL-2B",
+        "LFM3-VL-2B"
+      ],
+      "blurb": "Liquid lists 1.92B parameters across the language model, vision encoder and projector. Video input also consumes the 128,000-token budget.",
+      "license": "LFM Open License v1.0 (commercial threshold)",
+      "huggingface": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
+      "sources": [
+        "https://huggingface.co/LiquidAI/LFM3-VL-2B/raw/2c4698d322e04fd09df81e41d9a21dbe88b438ea/README.md",
+        "https://huggingface.co/LiquidAI/LFM3-VL-2B/raw/2c4698d322e04fd09df81e41d9a21dbe88b438ea/config.json",
+        "https://huggingface.co/LiquidAI/LFM3-VL-2B/raw/2c4698d322e04fd09df81e41d9a21dbe88b438ea/LICENSE",
+        "https://www.liquid.ai/blog/lfm3"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "lfm2-5-24b-a2b",
+      "name": "LFM2.5 24B-A2B",
+      "family": "LiquidAI",
+      "params": 24,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "Liquid LFM2.5 24B",
+        "LiquidAI/LFM2.5-24B-A2B",
+        "LFM2.5-24B-A2B"
+      ],
+      "blurb": "This reasoning model has 24B total parameters and 2B active per token. Its context window is 131,072 tokens.",
+      "license": "LFM Open License v1.0 (commercial threshold)",
+      "huggingface": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+      "sources": [
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/raw/3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2/README.md",
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/raw/3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2/config.json",
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/raw/3dc4cd09c9a2a99e1e819693e79d3aba5e9bb4f2/LICENSE"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 2
+    },
+    {
+      "id": "gemma-4-e2b-it",
+      "name": "Gemma 4 E2B IT",
+      "family": "Gemma",
+      "params": 5.1,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Gemma 4 E2B Instruct",
+        "google/gemma-4-E2B-it",
+        "gemma-4-E2B-it"
+      ],
+      "blurb": "Google lists 5.1B parameters including embeddings and 2.3B effective parameters. The latter is not an expert count or a download size.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/google/gemma-4-E2B-it",
+      "sources": [
+        "https://huggingface.co/google/gemma-4-E2B-it/raw/4adf15748de9e1a0097b6274cee9c15836c41c37/README.md",
+        "https://huggingface.co/google/gemma-4-E2B-it/raw/4adf15748de9e1a0097b6274cee9c15836c41c37/config.json",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "gemma-4-e4b-it",
+      "name": "Gemma 4 E4B IT",
+      "family": "Gemma",
+      "params": 8,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Gemma 4 E4B Instruct",
+        "google/gemma-4-E4B-it",
+        "gemma-4-E4B-it"
+      ],
+      "blurb": "Google lists 8B parameters including embeddings and 4.5B effective parameters. The latter is not an expert count or a download size.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/google/gemma-4-E4B-it",
+      "sources": [
+        "https://huggingface.co/google/gemma-4-E4B-it/raw/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/README.md",
+        "https://huggingface.co/google/gemma-4-E4B-it/raw/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "family": "OpenAI",
+      "params": 21,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe"
+      ],
+      "aliases": [
+        "OpenAI GPT OSS 20B",
+        "openai/gpt-oss-20b",
+        "gpt-oss-20b"
+      ],
+      "blurb": "OpenAI lists 21B total parameters and 3.6B active per token. Use the harmony format and keep the Metal download separate.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/openai/gpt-oss-20b",
+      "sources": [
+        "https://huggingface.co/openai/gpt-oss-20b/raw/6cee5e81ee83917806bbde320786a8fb61efebee/README.md",
+        "https://huggingface.co/openai/gpt-oss-20b/raw/6cee5e81ee83917806bbde320786a8fb61efebee/config.json",
+        "https://huggingface.co/openai/gpt-oss-20b/raw/6cee5e81ee83917806bbde320786a8fb61efebee/LICENSE",
+        "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 3.6
+    },
+    {
+      "id": "mimo-v2-6-distill-qwen-9b",
+      "name": "MiMo V2.6 Distill Qwen 9B",
+      "family": "MiMo",
+      "params": 9,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "Xiaomi MiMo V2.6 Distill Qwen 9B",
+        "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+        "MiMo-V2.6-Distill-Qwen-9B"
+      ],
+      "blurb": "This text checkpoint is a distillation based on Qwen3.5-9B. Its SGLang quickstart is separate from the MiMo V2.6 Flash and Pro setups.",
+      "license": "MIT metadata; publisher Use Restrictions also apply",
+      "huggingface": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+      "sources": [
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/raw/4ebd5043501b335f24e4968767f3995ab43e60a4/README.md",
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/raw/4ebd5043501b335f24e4968767f3995ab43e60a4/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+    },
+    {
+      "id": "mimo-v2-6-flash-rl-moe",
+      "name": "MiMo V2.6 Flash RL",
+      "family": "MiMo",
+      "params": 309,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Xiaomi MiMo V2.6 Flash RL",
+        "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "MiMo-V2.6-Flash-RL"
+      ],
+      "blurb": "The Flash RL checkpoint has 15B active parameters per token. The audio tokenizer and draft files are separate from the main weight shards.",
+      "license": "MIT metadata; publisher Use Restrictions also apply",
+      "huggingface": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "sources": [
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/raw/9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92/README.md",
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/raw/9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 15
+    },
+    {
+      "id": "mimo-v2-6-pro-rl-moe",
+      "name": "MiMo V2.6 Pro RL",
+      "family": "MiMo",
+      "params": 1020,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Xiaomi MiMo V2.6 Pro RL",
+        "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+        "MiMo-V2.6-Pro-RL"
+      ],
+      "blurb": "The Pro RL checkpoint has 42B active parameters per token. The audio tokenizer and draft files are separate from the main weight shards.",
+      "license": "MIT metadata; publisher Use Restrictions also apply",
+      "huggingface": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "sources": [
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/raw/c8cea722e6b03e0358b9e0ae3684b6d9c6fa01e8/README.md",
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/raw/c8cea722e6b03e0358b9e0ae3684b6d9c6fa01e8/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 42
+    },
+    {
+      "id": "mimo-v2-6-flash-mopd-moe",
+      "name": "MiMo V2.6 Flash MOPD",
+      "family": "MiMo",
+      "params": 309,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Xiaomi MiMo V2.6 Flash MOPD",
+        "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+        "MiMo-V2.6-Flash-MOPD"
+      ],
+      "blurb": "The Flash MOPD checkpoint has 15B active parameters per token. The audio tokenizer and draft files are separate from the main weight shards.",
+      "license": "MIT metadata; publisher Use Restrictions also apply",
+      "huggingface": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+      "sources": [
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD/raw/a4e75e0c97f418be3bca40d6371c3a09638c0b94/README.md",
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD/raw/a4e75e0c97f418be3bca40d6371c3a09638c0b94/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 15
+    },
+    {
+      "id": "mimo-v2-6-pro-mopd-moe",
+      "name": "MiMo V2.6 Pro MOPD",
+      "family": "MiMo",
+      "params": 1020,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision",
+        "audio"
+      ],
+      "aliases": [
+        "Xiaomi MiMo V2.6 Pro MOPD",
+        "XiaomiMiMo/MiMo-V2.6-Pro-MOPD",
+        "MiMo-V2.6-Pro-MOPD"
+      ],
+      "blurb": "The Pro MOPD checkpoint has 42B active parameters per token. The audio tokenizer and draft files are separate from the main weight shards.",
+      "license": "MIT metadata; publisher Use Restrictions also apply",
+      "huggingface": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD",
+      "sources": [
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD/raw/e94b6b4e3b4fb80f7093c87a4c4e26b093dfc66a/README.md",
+        "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD/raw/e94b6b4e3b4fb80f7093c87a4c4e26b093dfc66a/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 42
+    },
+    {
+      "id": "qwen3-8-flash-next-125b-a6b-moe",
+      "name": "Qwen3.8 Flash Next",
+      "family": "Qwen",
+      "params": 125,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "Qwen 3.8 Flash Next",
+        "Qwen/Qwen3.8-Flash-Next",
+        "Qwen3.8-Flash-Next"
+      ],
+      "blurb": "Qwen lists 125B parameters with 6B active, plus 51B for n-gram embeddings and 4B for MTP. The native context is 262,144 tokens. This is not the hosted Flash version.",
+      "license": "Qwen Community License 1.0",
+      "huggingface": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/812d96e10a0dd82b69d749e68693698cf6c36daa/README.md",
+        "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/812d96e10a0dd82b69d749e68693698cf6c36daa/config.json",
+        "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/812d96e10a0dd82b69d749e68693698cf6c36daa/LICENSE"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
+      "activeParams": 6
     },
     {
       "id": "qwen4-35b-a3b-moe",
