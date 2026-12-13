@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft-07/schema#",
   "_description": "Hardware build catalog with source-bound performance and whole-system US reference prices or estimates. A new package date does not reverify retained rows. See per-build priceNote and the dated pricing snapshot for the selected named offers, tax, condition and availability limits.",
   "_lastUpdated": "2026-11-08",
-  "_count": 82,
+  "_count": 83,
   "builds": [
     {
       "id": "your-laptop-8gb",
@@ -8712,6 +8712,77 @@
         "storageGB": 1000
       },
       "specCheckedOn": "2026-11-07"
+    },
+    {
+      "id": "amd-ryzen-ai-halo-rah-002-192",
+      "name": "AMD Ryzen AI Halo RAH-002 (Max+ PRO 495, 192 GB, 2 TB)",
+      "vendor": "AMD",
+      "category": "amd",
+      "formFactor": "mini desktop",
+      "memoryGB": 192,
+      "usableMemoryGB": null,
+      "capacityStatus": "unverified",
+      "bandwidthGBs": 273,
+      "configuration": {
+        "cpuCores": 16,
+        "storageGB": 2000
+      },
+      "specCheckedOn": "2026-12-13",
+      "priceUSD": null,
+      "priceVerifiedOn": null,
+      "priceNote": "AMD lists this US developer system with 192 GB of unified memory and a 2 TB SSD. No verified current offer is available for this configuration here.",
+      "tps": {
+        "8b": null,
+        "14b": null,
+        "30b": null,
+        "70b": null,
+        "120b_moe": null,
+        "235b_moe": null
+      },
+      "pp": {
+        "8b": null,
+        "14b": null,
+        "30b": null,
+        "70b": null,
+        "120b_moe": null,
+        "235b_moe": null
+      },
+      "ttft100k": {
+        "8b": null,
+        "14b": null,
+        "30b": null,
+        "70b": null,
+        "120b_moe": null,
+        "235b_moe": null
+      },
+      "imageSec": {},
+      "videoSec": {},
+      "benchmarks": [],
+      "idleW": null,
+      "activeW": null,
+      "tflopsFP16": null,
+      "tflopsFP8": null,
+      "topsINT8": null,
+      "softwareStack": "Linux or Windows 11 / AMD ROCm",
+      "softwareMaturity": null,
+      "softwareNote": "AMD lists the Radeon 8065S integrated GPU with 40 compute units. The Halo coding playbook uses LM Studio and Qwen3-Coder-30B-A3B. It gives no RAH-002 throughput result.",
+      "extensibility": null,
+      "extensibilityNote": "AMD specifies one 10 Gbps Ethernet port and a 2 TB M.2 SSD. No multi-node performance is established.",
+      "pros": [
+        "192 GB of shared LPDDR5x memory at 273 GB/s",
+        "AMD supports up to 160 GB of graphics allocation."
+      ],
+      "cons": [
+        "The OS and applications share the memory pool. Model headroom varies with allocation and context."
+      ],
+      "tagline": "A 192 GB desktop with a configurable graphics memory allocation.",
+      "reviews": [],
+      "searchAliases": [
+        "AMD Ryzen AI Halo 192 GB",
+        "RAH-002",
+        "Ryzen AI Max+ PRO 495 192 GB",
+        "Radeon 8065S"
+      ]
     }
   ],
   "_coverage": {
