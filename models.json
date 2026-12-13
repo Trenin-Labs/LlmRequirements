@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft-07/schema#",
   "_description": "LLM model catalog with ratings and VRAM requirements. See README.md for schema.",
   "_lastUpdated": "2026-11-08",
-  "_count": 78,
+  "_count": 81,
   "models": [
     {
       "id": "lfm3-1-7b",
@@ -3642,6 +3642,166 @@
         "aime": null
       },
       "benchmarkNotes": "Moonshot reports GPQA-Diamond 94.2 for Kimi K3.1 Pro at reasoning effort max, temperature 1.0 and top-p 0.95. This is publisher evaluation evidence, not an independent local run or a hardware throughput measurement. Terminal-Bench 4.0, SWE-Marathon v1.1, DeepSWE v1.1 and HLE-Full are retained under their published protocols rather than relabelled into older benchmark columns. Editorial ratings and a comparable overall ranking remain unqualified."
+    },
+    {
+      "id": "nemotron-3-5-bolt-e2b",
+      "name": "Nemotron 3.5 Bolt E2B",
+      "family": "Nemotron",
+      "params": 5,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 65.536,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "Bolt E2B",
+        "NVIDIA Nemotron 3.5 Bolt E2B",
+        "Bolt E2B 2GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+        "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+        "NVIDIA-Nemotron-3.5-Bolt-E2B-BF16"
+      ],
+      "blurb": "NVIDIA lists 5B total and 2B effective parameters for this text model. The 2GB label is not the download size. The published llama.cpp example sets a 65,536-token window.",
+      "license": "OpenMDW-1.1 (Gemma 4 base: Apache-2.0)",
+      "huggingface": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/raw/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/raw/a72c56a64fbff24246ca8ffb44e7e445c1d08631/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/raw/a72c56a64fbff24246ca8ffb44e7e445c1d08631/config.json",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/tree/2d9e14bfc11f514814d65fd3c1f7126ded6cc524",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/tree/a72c56a64fbff24246ca8ffb44e7e445c1d08631"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No matched local measurement for this checkpoint, hardware and runtime is listed here."
+    },
+    {
+      "id": "nemotron-3-5-bolt-e4b",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "family": "Nemotron",
+      "params": 8,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 65.536,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "Bolt E4B",
+        "NVIDIA Nemotron 3.5 Bolt E4B",
+        "Bolt E4B 4GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+        "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+        "NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+      ],
+      "blurb": "NVIDIA lists 8B total and 4B effective parameters for this text model. The 4GB label is not the download size. The published llama.cpp example sets a 65,536-token window.",
+      "license": "OpenMDW-1.1 (Gemma 4 base: Apache-2.0)",
+      "huggingface": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/raw/f42033d1f1cbbb6c01610ee05d33644e7a611f49/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/raw/45cdd367821cb229f1484dfa665954f738f710dc/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/raw/45cdd367821cb229f1484dfa665954f738f710dc/config.json",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/tree/f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/tree/45cdd367821cb229f1484dfa665954f738f710dc"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No matched local measurement for this checkpoint, hardware and runtime is listed here."
+    },
+    {
+      "id": "nemotron-3-5-bolt-74b-a9b-moe",
+      "name": "Nemotron 3.5 Bolt 74B-A9B",
+      "family": "Nemotron",
+      "params": 74,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 262.144,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "NVIDIA Nemotron 3.5 Bolt 74B-A9B",
+        "Bolt 74B A9B",
+        "Bolt 74B-A9B 24GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+        "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
+        "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16"
+      ],
+      "blurb": "This hybrid model uses 9B of its 74B parameters per token. The IQ2 text file, vision projector and speculative draft model are separate downloads. The 24GB label is not a measured VRAM minimum.",
+      "license": "OpenMDW-1.1",
+      "huggingface": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/raw/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/raw/e0590ed2f3a564fd99725d9d891cb09deb7cc201/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/raw/e09a4cedb1787db1760375ee5539f222cae0c672/README.md",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/raw/e0590ed2f3a564fd99725d9d891cb09deb7cc201/config.json",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/raw/e09a4cedb1787db1760375ee5539f222cae0c672/config.json",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/tree/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/tree/e0590ed2f3a564fd99725d9d891cb09deb7cc201",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/tree/e09a4cedb1787db1760375ee5539f222cae0c672"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      },
+      "benchmarkNotes": "No matched local measurement for this checkpoint, hardware and runtime is listed here.",
+      "activeParams": 9
     }
   ]
 }
