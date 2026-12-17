@@ -3618,8 +3618,19 @@
       "vramMinQ4": null,
       "vramComfortQ4": null,
       "ratings": {},
-      "tags": ["moe", "frontier", "agents", "coding", "vision", "native-mxfp4"],
-      "aliases": ["Kimi-K3.1-Pro", "Kimi K3.1 Pro", "moonshotai/Kimi-K3.1-Pro"],
+      "tags": [
+        "moe",
+        "frontier",
+        "agents",
+        "coding",
+        "vision",
+        "native-mxfp4"
+      ],
+      "aliases": [
+        "Kimi-K3.1-Pro",
+        "Kimi K3.1 Pro",
+        "moonshotai/Kimi-K3.1-Pro"
+      ],
       "blurb": "Moonshot's Kimi K3.1 Pro is a text-and-image MoE with 2.8T total and 104B active parameters, a 1,048,576-token configured context, and KDA plus Gated DSA attention. Its native mixed MXFP4/BF16 checkpoint contains 1,561.293 GB of weight files. This is not a GGUF Q4_K_M artifact or a measured memory requirement. The cited Pro sources do not establish a runnable setup or throughput on a catalog build.",
       "license": "Kimi K3.1-Pro License (conditional)",
       "huggingface": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -3686,12 +3697,38 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 86.6,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 15.1,
+        "terminal_bench_4_1": 5.6,
+        "hle_diamond": 15.2,
+        "aa_omniscience_v1_1": -8.6,
+        "automation_bench_aa": 41.8,
+        "gdp_pdf": 16.8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 3.4
+      "activeParams": 3.4,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "thinkingmachines/Inkling-2-Mini (2026-11-20)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 20.5,
+          "hallucinationRatePct": 36.6
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+          "settings": "Thinking Machines Lab official model card evaluation table, reasoning on (3 looped passes), no tools",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "inkling-2-small-594b-a17b-moe",
@@ -3741,12 +3778,38 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 93,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 25.4,
+        "terminal_bench_4_1": 13.6,
+        "hle_diamond": 28.7,
+        "aa_omniscience_v1_1": 16.1,
+        "automation_bench_aa": 45.6,
+        "gdp_pdf": 25.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 17
+      "activeParams": 17,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "thinkingmachines/Inkling-2-Small (2026-11-05)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 33.8,
+          "hallucinationRatePct": 26.7
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-small/",
+          "settings": "Thinking Machines Lab official model card evaluation table, release blog states all evals run at effort 0.99 (xhigh), temp 1.0, 1M max trajectory, no tools",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "mistral-large-4-1t-a52b-moe",
@@ -3793,10 +3856,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 15,
+        "terminal_bench_4_1": 24.7,
+        "hle_diamond": 17.3,
+        "aa_omniscience_v1_1": 5.1,
+        "automation_bench_aa": 57.8,
+        "gdp_pdf": 17.6
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 52
+      "activeParams": 52,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "mistralai/Mistral-Large-4-1T-A52B (2026-10-29)",
+        "reasoningEffort": "high",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 26,
+          "hallucinationRatePct": 28.2
+        }
+      }
     },
     {
       "id": "amazon-ergo-1t1-a55b-moe",
@@ -3842,10 +3922,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 28.8,
+        "terminal_bench_4_1": 49,
+        "hle_diamond": 20.5,
+        "aa_omniscience_v1_1": 19.1,
+        "automation_bench_aa": 69,
+        "gdp_pdf": 16.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 55
+      "activeParams": 55,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "Amazon-FMR/Ergo (2026-12-01)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text-only",
+        "omniscience": {
+          "accuracyPct": 34,
+          "hallucinationRatePct": 22.6
+        }
+      }
     },
     {
       "id": "aion-1-0-instruct-2-3b",
@@ -3887,11 +3984,25 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 28.2,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+          "settings": "No tools, thinking off (non-reasoning 2.3B SLM), EleutherAI lm-evaluation-harness per model card. GPQA Diamond subset per Microsoft eval metadata. Exact shot count and sampling parameters are not stated in the card.",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "mellum2-1-12b-a2-5b-instruct",
@@ -3934,12 +4045,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 48.6,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 2.5
+      "activeParams": 2.5,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+          "settings": "no-tools, thinking off (direct answer without chain-of-thought), greedy decoding (non-agentic evals), self-reported by JetBrains",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "wepocketmodel-1-0-2b",
@@ -3983,11 +4108,25 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 35.86,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://arxiv.org/abs/2611.27365",
+          "settings": "no-tools, thinking off (standard autoregressive generation path, chat_template.jinja has no thinking block), single-task generation evaluation using benchmark standard metric (decoding temperature not disclosed in technical report)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "wepocketmodel-1-0-4b",
@@ -4031,11 +4170,25 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 54.04,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://arxiv.org/abs/2611.27365",
+          "settings": "no-tools, thinking off (standard autoregressive generation path, chat_template.jinja has no thinking block), single-task generation evaluation using benchmark standard metric (decoding temperature not disclosed in technical report)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "flint-v1-1-39-8b-a2-5b-moe",
@@ -4080,7 +4233,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 2.5
@@ -4127,7 +4286,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
     },
@@ -4170,11 +4335,25 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 34.8,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://arxiv.org/abs/2610.02665",
+          "settings": "no-tools, thinking off (enable_thinking=false), diffusion DDIM-32 recommended sampler (32 steps, block_length=32, guidance_scale=3.0, score_temp=0.3, self-conditioning on, max 4,096 tokens, 10-seed pass@1 mean +/- 1.99 two-SE)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "nemotron-labs-sigma-8b-instruct",
@@ -4215,11 +4394,25 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 42.93,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://arxiv.org/abs/2610.02665",
+          "settings": "no-tools, thinking off (enable_thinking=false), diffusion DDIM-32 recommended sampler (32 steps, block_length=32, guidance_scale=3.0, score_temp=0.3, self-conditioning on, max 4,096 tokens, 10-seed pass@1 mean +/- 1.75 two-SE)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gigachat4-37b-a4b-moe",
@@ -4260,12 +4453,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 70,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 4
+      "activeParams": 4,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+          "settings": "No tools, Reasoning mode (default mode when chat_template_kwargs.reasoning is omitted). Sber technical report (Section 7.1) notes a custom GPQA Diamond evaluator, dedicated 37B technical report is forthcoming so exact repeat count, sampling temperature, and FP8 vs BF16 eval precision are not separately stated on the 37B card. Instant mode (thinking off) scores 55.0% and is kept separate.",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gigachat4-708b-a41b-moe",
@@ -4306,12 +4513,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 82.8,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 41
+      "activeParams": 41,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "settings": "Reasoning mode (default), no tools, vendor evaluator (GigaChat 4 Technical Report Section 7.1 and Table 8), single pass (164/198 = 82.83%)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "ling-3-2-air-124b-a5-5b-moe",
@@ -4354,10 +4575,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 8.1,
+        "terminal_bench_4_1": 27.3,
+        "hle_diamond": 10.6,
+        "aa_omniscience_v1_1": -13.4,
+        "automation_bench_aa": 60.8,
+        "gdp_pdf": 15.8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 5.5
+      "activeParams": 5.5,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "inclusionAI/Ling-3.2-air (2026-11-23)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 24,
+          "hallucinationRatePct": 49.3
+        }
+      }
     },
     {
       "id": "ling-3-2-flash-560b-a25b-moe",
@@ -4400,10 +4638,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 17.4,
+        "terminal_bench_4_1": 35.4,
+        "hle_diamond": 18.5,
+        "aa_omniscience_v1_1": 8.2,
+        "automation_bench_aa": 64.4,
+        "gdp_pdf": 24.8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 25
+      "activeParams": 25,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "inclusionAI/Ling-3.2-flash (2026-12-05)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 31.8,
+          "hallucinationRatePct": 34.7
+        }
+      }
     },
     {
       "id": "tencent-hy4-770b-moe",
@@ -4453,10 +4708,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 31.2,
+        "terminal_bench_4_1": 37.9,
+        "hle_diamond": 32.7,
+        "aa_omniscience_v1_1": 5.4,
+        "automation_bench_aa": 65.6,
+        "gdp_pdf": 21.6
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 49
+      "activeParams": 49,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "tencent/Hy4 (2026-11-03)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 50,
+          "hallucinationRatePct": 89.1
+        }
+      }
     },
     {
       "id": "tencent-hy4-flash-220b-moe",
@@ -4507,10 +4779,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 20,
+        "terminal_bench_4_1": 17.2,
+        "hle_diamond": 17.9,
+        "aa_omniscience_v1_1": -24.7,
+        "automation_bench_aa": 61,
+        "gdp_pdf": 17.8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 12
+      "activeParams": 12,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "tencent/Hy4-flash (2026-11-16)",
+        "reasoningEffort": "high",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 35.2,
+          "hallucinationRatePct": 92.4
+        }
+      }
     },
     {
       "id": "sarvam-105b-1711",
@@ -4551,12 +4840,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 78.2,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 10.3
+      "activeParams": 10.3,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/sarvamai/sarvam-105b-1711",
+          "settings": "no-tools, thinking on, vLLM serving (131,072 ctx), temp 1.0, max 65,536 output tokens, exact match on answer tag, mean over 8 samples (verified in benchmark_config.yaml)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "ernie-5-5-flash-preview-280b-moe",
@@ -4600,10 +4903,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 22.6,
+        "terminal_bench_4_1": 30.3,
+        "hle_diamond": 22.5,
+        "aa_omniscience_v1_1": 5.8,
+        "automation_bench_aa": 70.6,
+        "gdp_pdf": 9.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 14
+      "activeParams": 14,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "baidu/ERNIE-5.5-Flash-Preview (2026-11-23)",
+        "reasoningEffort": "high",
+        "inputMode": "text-only",
+        "omniscience": {
+          "accuracyPct": 34,
+          "hallucinationRatePct": 42.8
+        }
+      }
     },
     {
       "id": "nemotron-3-5-super-vl-120b-a12b-moe",
@@ -4652,12 +4972,38 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 89.52,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 6.1,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 8.8,
+        "aa_omniscience_v1_1": -2.9,
+        "automation_bench_aa": 14.8,
+        "gdp_pdf": 8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 12
+      "activeParams": 12,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 (2026-10-15)",
+        "reasoningEffort": "high",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 21.2,
+          "hallucinationRatePct": 30.5
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+          "settings": "no-tools, enable_thinking true, temp 1.0, top_p 0.95, unbounded output tokens within 262K served context, vLLM 0.30.0, NeMo Gym GPQA recipe (198 Qs x 8 repeats, letter extraction after Answer:, mean of 2 runs)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "lfm3-vl-2b",
@@ -4702,9 +5048,26 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 0,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 4.6,
+        "aa_omniscience_v1_1": -75.9,
+        "automation_bench_aa": 0.2,
+        "gdp_pdf": 0
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "LiquidAI/LFM3-VL-2B (2026-10-27)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 8.7,
+          "hallucinationRatePct": 92.7
+        }
+      }
     },
     {
       "id": "lfm2-5-24b-a2b",
@@ -4745,12 +5108,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 74.4,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 2
+      "activeParams": 2,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+          "settings": "vLLM, always-on reasoning (<think>), no tools, temp 0.6, max output tokens 32,768",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gemma-4-e2b-it",
@@ -4793,11 +5170,24 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 43.3,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "No tools, independent run (Gemma 4 E2B Reasoning), regex answer extraction, pass@1, temp 0.6 (or lab-recommended), closed-book.",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gemma-4-e4b-it",
@@ -4840,11 +5230,36 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 57.6,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 0,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 3.7,
+        "aa_omniscience_v1_1": -20.7,
+        "automation_bench_aa": 0.5,
+        "gdp_pdf": 1
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "google/gemma-4-E4B-it (2026-04-02)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 9.7,
+          "hallucinationRatePct": 33.6
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "No tools, independent run (Gemma 4 E4B Reasoning, 114/198), regex answer extraction, pass@1, temp 0.6 (or lab-recommended), closed-book",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gpt-oss-20b",
@@ -4886,12 +5301,33 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 68.8,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 4.8,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": 0.2,
+        "gdp_pdf": 2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 3.6
+      "activeParams": 3.6,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "openai/gpt-oss-20b (2025-08-05)",
+        "reasoningEffort": "high",
+        "inputMode": "text-only"
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "standardized zero-shot, no tools, reasoning effort high, temp 0.6",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "mimo-v2-6-distill-qwen-9b",
@@ -4933,7 +5369,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
     },
@@ -4979,10 +5421,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 21.6,
+        "terminal_bench_4_1": 23.7,
+        "hle_diamond": 13.7,
+        "aa_omniscience_v1_1": -10.8,
+        "automation_bench_aa": 64.1,
+        "gdp_pdf": 9
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 15
+      "activeParams": 15,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "XiaomiMiMo/MiMo-V2.6-Flash-RL (2026-09-21)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 27.2,
+          "hallucinationRatePct": 52.2
+        }
+      }
     },
     {
       "id": "mimo-v2-6-pro-rl-moe",
@@ -5026,10 +5485,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 24,
+        "terminal_bench_4_1": 35.4,
+        "hle_diamond": 15.2,
+        "aa_omniscience_v1_1": -4.5,
+        "automation_bench_aa": 58.6,
+        "gdp_pdf": 19.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 42
+      "activeParams": 42,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "XiaomiMiMo/MiMo-V2.6-Pro-RL (2026-09-21)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 34.8,
+          "hallucinationRatePct": 60.2
+        }
+      }
     },
     {
       "id": "mimo-v2-6-flash-mopd-moe",
@@ -5073,7 +5549,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 15
@@ -5120,7 +5602,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 42
@@ -5165,12 +5653,37 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 92.3,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 27.1,
+        "terminal_bench_4_1": 24.2,
+        "hle_diamond": 16.3,
+        "aa_omniscience_v1_1": -12.2,
+        "automation_bench_aa": 55.9,
+        "gdp_pdf": 15.6
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 6
+      "activeParams": 6,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "Qwen/Qwen3.8-Flash-Next (2026-08-26)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 23.5,
+          "hallucinationRatePct": 46.8
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "no-tools, reasoning enabled, standardized zero-shot prompt",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     }
   ]
 }
