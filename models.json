@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft-07/schema#",
   "_description": "LLM model catalog with ratings and VRAM requirements. See README.md for schema.",
   "_lastUpdated": "2026-11-08",
-  "_count": 113,
+  "_count": 118,
   "models": [
     {
       "id": "lfm3-1-7b",
@@ -3618,8 +3618,19 @@
       "vramMinQ4": null,
       "vramComfortQ4": null,
       "ratings": {},
-      "tags": ["moe", "frontier", "agents", "coding", "vision", "native-mxfp4"],
-      "aliases": ["Kimi-K3.1-Pro", "Kimi K3.1 Pro", "moonshotai/Kimi-K3.1-Pro"],
+      "tags": [
+        "moe",
+        "frontier",
+        "agents",
+        "coding",
+        "vision",
+        "native-mxfp4"
+      ],
+      "aliases": [
+        "Kimi-K3.1-Pro",
+        "Kimi K3.1 Pro",
+        "moonshotai/Kimi-K3.1-Pro"
+      ],
       "blurb": "Moonshot's Kimi K3.1 Pro is a text-and-image MoE with 2.8T total and 104B active parameters, a 1,048,576-token configured context, and KDA plus Gated DSA attention. Its native mixed MXFP4/BF16 checkpoint contains 1,561.293 GB of weight files. This is not a GGUF Q4_K_M artifact or a measured memory requirement. The cited Pro sources do not establish a runnable setup or throughput on a catalog build.",
       "license": "Kimi K3.1-Pro License (conditional)",
       "huggingface": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -3793,10 +3804,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 15,
+        "terminal_bench_4_1": 24.7,
+        "hle_diamond": 17.3,
+        "aa_omniscience_v1_1": 5.1,
+        "automation_bench_aa": 57.8,
+        "gdp_pdf": 17.6
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 52
+      "activeParams": 52,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "mistralai/Mistral-Large-4-1T-A52B (2026-10-29)",
+        "reasoningEffort": "high",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 26,
+          "hallucinationRatePct": 28.2
+        }
+      }
     },
     {
       "id": "amazon-ergo-1t1-a55b-moe",
@@ -3842,10 +3870,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 28.8,
+        "terminal_bench_4_1": 49,
+        "hle_diamond": 20.5,
+        "aa_omniscience_v1_1": 19.1,
+        "automation_bench_aa": 69,
+        "gdp_pdf": 16.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 55
+      "activeParams": 55,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "Amazon-FMR/Ergo (2026-12-01)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text-only",
+        "omniscience": {
+          "accuracyPct": 34,
+          "hallucinationRatePct": 22.6
+        }
+      }
     },
     {
       "id": "aion-1-0-instruct-2-3b",
@@ -3889,7 +3934,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
     },
@@ -3934,12 +3985,26 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 48.6,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 2.5
+      "activeParams": 2.5,
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "off",
+          "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+          "settings": "no-tools, thinking off (direct answer without chain-of-thought), greedy decoding (non-agentic evals), self-reported by JetBrains",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "wepocketmodel-1-0-2b",
@@ -4080,7 +4145,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 2.5
@@ -4127,7 +4198,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
     },
@@ -4262,7 +4339,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 4
@@ -4600,10 +4683,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 22.6,
+        "terminal_bench_4_1": 30.3,
+        "hle_diamond": 22.5,
+        "aa_omniscience_v1_1": 5.8,
+        "automation_bench_aa": 70.6,
+        "gdp_pdf": 9.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 14
+      "activeParams": 14,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "baidu/ERNIE-5.5-Flash-Preview (2026-11-23)",
+        "reasoningEffort": "high",
+        "inputMode": "text-only",
+        "omniscience": {
+          "accuracyPct": 34,
+          "hallucinationRatePct": 42.8
+        }
+      }
     },
     {
       "id": "nemotron-3-5-super-vl-120b-a12b-moe",
@@ -4652,12 +4752,38 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 89.52,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 6.1,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 8.8,
+        "aa_omniscience_v1_1": -2.9,
+        "automation_bench_aa": 14.8,
+        "gdp_pdf": 8
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 12
+      "activeParams": 12,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 (2026-10-15)",
+        "reasoningEffort": "high",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 21.2,
+          "hallucinationRatePct": 30.5
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "vendor",
+          "thinking": "on",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+          "settings": "no-tools, enable_thinking true, temp 1.0, top_p 0.95, unbounded output tokens within 262K served context, vLLM 0.30.0, NeMo Gym GPQA recipe (198 Qs x 8 repeats, letter extraction after Answer:, mean of 2 runs)",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "lfm3-vl-2b",
@@ -4793,11 +4919,24 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 43.3,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "No tools, independent run (Gemma 4 E2B Reasoning), regex answer extraction, pass@1, temp 0.6 (or lab-recommended), closed-book.",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gemma-4-e4b-it",
@@ -4840,11 +4979,36 @@
         "swebench_ver": null,
         "aider": null,
         "livecodebench": null,
-        "gpqa": null,
+        "gpqa": 57.6,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 0,
+        "terminal_bench_4_1": 0,
+        "hle_diamond": 3.7,
+        "aa_omniscience_v1_1": -20.7,
+        "automation_bench_aa": 0.5,
+        "gdp_pdf": 1
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "google/gemma-4-E4B-it (2026-04-02)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 9.7,
+          "hallucinationRatePct": 33.6
+        }
+      },
+      "benchmarkProvenance": {
+        "gpqa": {
+          "source": "independent",
+          "thinking": "on",
+          "settings": "No tools, independent run (Gemma 4 E4B Reasoning, 114/198), regex answer extraction, pass@1, temp 0.6 (or lab-recommended), closed-book",
+          "fetchedOn": "2026-12-16"
+        }
+      }
     },
     {
       "id": "gpt-oss-20b",
@@ -4933,7 +5097,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed."
     },
@@ -4979,10 +5149,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 21.6,
+        "terminal_bench_4_1": 23.7,
+        "hle_diamond": 13.7,
+        "aa_omniscience_v1_1": -10.8,
+        "automation_bench_aa": 64.1,
+        "gdp_pdf": 9
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 15
+      "activeParams": 15,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "XiaomiMiMo/MiMo-V2.6-Flash-RL (2026-09-21)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 27.2,
+          "hallucinationRatePct": 52.2
+        }
+      }
     },
     {
       "id": "mimo-v2-6-pro-rl-moe",
@@ -5026,10 +5213,27 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": 24,
+        "terminal_bench_4_1": 35.4,
+        "hle_diamond": 15.2,
+        "aa_omniscience_v1_1": -4.5,
+        "automation_bench_aa": 58.6,
+        "gdp_pdf": 19.2
       },
-      "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
-      "activeParams": 42
+      "activeParams": 42,
+      "benchmarkMeta": {
+        "suite": "v5.0.2",
+        "source": "independent",
+        "observedDate": "2026-12-16",
+        "checkpointMatch": "XiaomiMiMo/MiMo-V2.6-Pro-RL (2026-09-21)",
+        "reasoningEffort": "reasoning",
+        "inputMode": "text+images",
+        "omniscience": {
+          "accuracyPct": 34.8,
+          "hallucinationRatePct": 60.2
+        }
+      }
     },
     {
       "id": "mimo-v2-6-flash-mopd-moe",
@@ -5073,7 +5277,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 15
@@ -5120,7 +5330,13 @@
         "livecodebench": null,
         "gpqa": null,
         "mmlu_pro": null,
-        "aime": null
+        "aime": null,
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": null,
+        "hle_diamond": null,
+        "aa_omniscience_v1_1": null,
+        "automation_bench_aa": null,
+        "gdp_pdf": null
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 42
@@ -5171,6 +5387,243 @@
       },
       "benchmarkNotes": "No benchmark score is assigned here. A setup guide does not establish a measured generation speed.",
       "activeParams": 6
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-552b-moe",
+      "name": "DeepSeek V4.1-Flash-1214",
+      "family": "DeepSeek",
+      "params": 552,
+      "activeParams": 16,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision",
+        "agents"
+      ],
+      "aliases": [
+        "DeepSeek V4.1 Flash 1214",
+        "DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "blurb": "DeepSeek V4.1-Flash-1214 reads text and images. Its 552B backbone uses 8B parameters per input token and 16B per output token. The 48 weight files total 510.297 GB.",
+      "license": "MIT",
+      "huggingface": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sources": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/1589ebaad349c28fa53ee02584ff0b48c1728522/model.safetensors.index.json",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/README.md",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/314113f8a7dadb388215396ba5fbee2c610a04d6/config.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      }
+    },
+    {
+      "id": "mistral-5-nano-preview-95b-a7b-moe",
+      "name": "Mistral 5 Nano Preview",
+      "family": "Mistral",
+      "params": 95.2,
+      "activeParams": 6.7,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "NemoChonk Nano 95B A7B",
+        "NemoChonk-Nano-95B-A7B-Preview",
+        "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      ],
+      "blurb": "Mistral 5 Nano Preview reads text and images. The four NemoChonk weight files total 63.291 GB. Mistral shows how to serve Nano on one GPU with vLLM.",
+      "license": "Mistral 5 Ecosystem Open-Weight License",
+      "huggingface": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "sources": [
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/README.md",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/params.json",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/consolidated.safetensors.index.json",
+        "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/LICENSE.md"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      }
+    },
+    {
+      "id": "mistral-5-flash-preview-422b-a24b-moe",
+      "name": "Mistral 5 Flash Preview",
+      "family": "Mistral",
+      "params": 422.1,
+      "activeParams": 24.1,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "vision"
+      ],
+      "aliases": [
+        "NemoChonk Flash 422B A24B",
+        "NemoChonk-Flash-422B-A24B-Preview",
+        "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      ],
+      "blurb": "Mistral 5 Flash Preview accepts text and images. Its 13 NemoChonk weight files total 258.266 GB. Mistral's vLLM example splits the model across four GPUs.",
+      "license": "Mistral 5 Ecosystem Open-Weight License",
+      "huggingface": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "sources": [
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/5941d164b2d55751022d52304750b9878eafac29/README.md",
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/5941d164b2d55751022d52304750b9878eafac29/params.json",
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/5941d164b2d55751022d52304750b9878eafac29/consolidated.safetensors.index.json",
+        "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/5941d164b2d55751022d52304750b9878eafac29/LICENSE.md"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      }
+    },
+    {
+      "id": "nemotron-labs-cascade-3-30b-a3b-moe",
+      "name": "Nemotron Labs Cascade 3 30B A3B",
+      "family": "Nemotron",
+      "params": 31.578,
+      "activeParams": 3,
+      "type": "moe",
+      "modality": "text",
+      "contextK": 1048.576,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "moe",
+        "coding",
+        "agents"
+      ],
+      "aliases": [
+        "Nemotron Cascade 3",
+        "Nemotron-Labs Cascade-3",
+        "Nemotron-Labs-Cascade-3-30B-A3B",
+        "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      ],
+      "blurb": "NVIDIA trained Cascade 3 for coding tasks. Its 13 weight files total 63.157 GB. The vLLM example uses one GPU and includes a parser for reasoning output.",
+      "license": "OpenMDW 1.1",
+      "huggingface": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/69f8b672dd1512d2c3025183798d2276ef400c52/config.json",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/69f8b672dd1512d2c3025183798d2276ef400c52/model.safetensors.index.json",
+        "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      }
+    },
+    {
+      "id": "granite-switch-4-2-8b-preview",
+      "name": "Granite Switch 4.2 8B Preview",
+      "family": "Granite",
+      "params": 9.573,
+      "type": "dense",
+      "modality": "text",
+      "contextK": 131.072,
+      "sizeQ2": null,
+      "sizeQ4": null,
+      "sizeQ5": null,
+      "sizeQ8": null,
+      "vramMinQ2": null,
+      "vramMinQ4": null,
+      "vramComfortQ4": null,
+      "ratings": {},
+      "tags": [
+        "dense"
+      ],
+      "aliases": [
+        "IBM Granite Switch 4.2",
+        "granite-switch-4.2-preview",
+        "ibm-granite/granite-switch-4.2-preview"
+      ],
+      "blurb": "Granite Switch 4.2 combines IBM's 8B model, a safety adapter and 11 classifiers in one download. The four weight files total 19.148 GB.",
+      "license": "Apache-2.0",
+      "huggingface": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+      "sources": [
+        "https://huggingface.co/ibm-granite/granite-switch-4.2-preview/raw/068cfa9418cde56989a0a02192d1d8e5c87255a1/README.md",
+        "https://huggingface.co/ibm-granite/granite-switch-4.2-preview/raw/068cfa9418cde56989a0a02192d1d8e5c87255a1/config.json",
+        "https://huggingface.co/ibm-granite/granite-switch-4.2-preview/raw/068cfa9418cde56989a0a02192d1d8e5c87255a1/model.safetensors.index.json"
+      ],
+      "benchmarks": {
+        "hle": null,
+        "tb2": null,
+        "swebench_pro": null,
+        "swebench_ver": null,
+        "aider": null,
+        "livecodebench": null,
+        "gpqa": null,
+        "mmlu_pro": null,
+        "aime": null
+      }
     },
     {
       "id": "nemotron-3-5-bolt-e2b",

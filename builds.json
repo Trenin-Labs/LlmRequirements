@@ -1,7 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft-07/schema#",
-  "_description": "Hardware build catalog with source-bound performance and whole-system US reference prices or estimates. A new package date does not reverify retained rows. See per-build priceNote and the dated pricing snapshot for the selected named offers, tax, condition and availability limits.",
-  "_lastUpdated": "2026-11-08",
+  "_lastUpdated": "2026-12-20",
   "_count": 83,
   "builds": [
     {
@@ -14,7 +13,6 @@
       "usableMemoryGB": 5,
       "bandwidthGBs": 50,
       "priceUSD": 0,
-      "priceNote": "Free — you already own it. Numbers assume modern x86 CPU inference via llama.cpp Q4_K_M; integrated-GPU offload via Vulkan can be 20–50 % faster. Apple M-series laptops are listed separately under the Apple category.",
       "tps": {
         "8b": 4,
         "14b": null,
@@ -66,7 +64,6 @@
       "usableMemoryGB": 7,
       "bandwidthGBs": 70,
       "priceUSD": 0,
-      "priceNote": "Free — you already own it. Numbers assume modern x86 CPU inference via llama.cpp Q4_K_M with dual-channel DDR5; integrated-GPU offload via Vulkan can be 20–50 % faster.",
       "tps": {
         "8b": 7,
         "14b": 3,
@@ -119,7 +116,6 @@
       "usableMemoryGB": 11,
       "bandwidthGBs": 85,
       "priceUSD": 0,
-      "priceNote": "Free — you already own it. Numbers assume modern x86 CPU inference via llama.cpp Q4_K_M with dual-channel DDR5. A discrete consumer GPU (RTX 3060 12 GB and up) changes the picture entirely — see the NVIDIA-consumer category for those builds.",
       "tps": {
         "8b": 10,
         "14b": 5,
@@ -172,7 +168,6 @@
       "usableMemoryGB": 11,
       "bandwidthGBs": 120,
       "priceUSD": 799,
-      "priceNote": "May 2026 — Apple pulled the 256 GB SSD base; the 16 GB / 512 GB SKU is now the entry point. Old 256 GB units still sell used at ~$499.",
       "tps": {
         "8b": 22,
         "14b": 11,
@@ -294,7 +289,6 @@
       "extensibilityNote": "Sealed laptop. Thunderbolt-4 clustering works for inference but the chassis is the limit — no real upgrade path.",
       "tflopsFP16": 4,
       "vllmSupport": "community",
-      "priceNote": "Discontinued by Apple May 2026 (MacBook Air M5 is the current SKU in every regional configurator). Still available new on Amazon in EU/UK/JP (2025 model-year stock) and refurbished via Apple Refurb. priceUSD held as the historical anchor. Jun 2026 — Apple removed M4 from the Air buy-mac page globally; the M5 Air (16 GB) is the current SKU. Amazon still lists 2025 M4 13\" 16GB/512GB inventory (B0DZD9NV7L).",
       "priceVerifiedOn": "2026-06-27",
       "tflopsFP8": null,
       "topsINT8": 38,
@@ -379,8 +373,7 @@
       ],
       "regionPrices": {
         "HK": 7999
-      },
-      "priceNote": "Selected US offer observed 2026-11-07: $1,399 cash for one NEW Mac mini M4 with 10-core CPU, 10-core GPU, 24 GB memory and 512 GB SSD (MCYT4LL/A; Amazon B0DLBV145M), without AppleCare+. Sold and shipped by DataVision Computer Video. In Stock and free delivery were advertised for Herndon 20170, US; physical stock, other destinations, accepted checkout, final tax/order total and fulfilment remain unverified. This seller-specific reference replaces the unconfirmed $999 historical reference, not a market minimum or a like-for-like market-wide price increase. https://www.amazon.com/dp/B0DLBV145M"
+      }
     },
     {
       "id": "mbp-m4-pro-48",
@@ -393,7 +386,6 @@
       "bandwidthGBs": 273,
       "priceUSD": 2899,
       "discontinued": true,
-      "priceNote": "Discontinued by Apple Mar 2026 (M5 Pro is the current SKU); still available refurbished / third-party.",
       "tps": {
         "8b": 50,
         "14b": 28,
@@ -490,7 +482,6 @@
       "bandwidthGBs": 410,
       "priceUSD": 3999,
       "discontinued": true,
-      "priceNote": "Discontinued by Apple Mar 2026 (M5 Max is the current SKU); still available refurbished / third-party.",
       "tps": {
         "8b": 70,
         "14b": 40,
@@ -650,8 +641,7 @@
       "extensibilityNote": "Sealed laptop. Thunderbolt-4 (NOT TB5) clustering is technically possible but the chassis + fanless thermals make this a single-unit story.",
       "tflopsFP16": 5,
       "vllmSupport": "community",
-      "priceNote": "On December 11, 2026, Apple US listed one new 13-inch Silver MacBook Air M5, 10-core CPU, 8-core GPU, 16 GB RAM, 512 GB SSD, with the included 40W Dynamic Power Adapter (60W maximum) for US$1,299 before sales tax. The one-time price was unchanged. Apple showed free delivery for an example ZIP code. Apple advertised free standard shipping. Tax depends on the destination. ZIP eligibility, actual charges and timing, physical stock, checkout, order acceptance and delivery were not verified. https://www.apple.com/shop/buy-mac/macbook-air/13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-      "priceVerifiedOn": "2026-12-11",
+      "priceVerifiedOn": "2026-12-20",
       "tflopsFP8": null,
       "topsINT8": 38
     },
@@ -718,8 +708,7 @@
       "extensibilityNote": "Sealed laptop. TB5 cluster works in a pinch (~64 GB/s interconnect via MLX) but battery + thermals make this a single-unit story for most users.",
       "tflopsFP16": 13,
       "vllmSupport": "community",
-      "priceNote": "On December 11, 2026, Apple US listed one new 14-inch Space Black MacBook Pro M5 Pro, standard display, 18-core CPU, 20-core GPU, 48 GB RAM, 1 TB SSD, with the included 96W power adapter for US$3,299 before sales tax. The one-time price was unchanged. Apple offered a Continue button and free shipping, not a destination stock check. Apple advertised free standard shipping. Tax depends on the destination. ZIP eligibility, actual charges and timing, physical stock, checkout, order acceptance and delivery were not verified. https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-48gb-memory-1tb-storage",
-      "priceVerifiedOn": "2026-12-11",
+      "priceVerifiedOn": "2026-12-20",
       "tflopsFP8": null,
       "topsINT8": 38,
       "benchmarks": [
@@ -836,8 +825,7 @@
       "extensibilityNote": "Sealed laptop. TB5 MLX cluster works (two M5 Max MBPs → 128 GB pool over TB5) but rarely the right answer when the 128 GB single-box SKU exists.",
       "tflopsFP16": 22,
       "vllmSupport": "community",
-      "priceNote": "On December 11, 2026, Apple US listed one new 14-inch Space Black MacBook Pro M5 Max, standard display, 18-core CPU, 40-core GPU, 64 GB RAM, 2 TB SSD, with the included 96W power adapter for US$5,099 before sales tax. The one-time price was unchanged. Apple showed free delivery from January 6 to 13 for an example ZIP code. This was not an immediate stock offer. Apple advertised free standard shipping. Tax depends on the destination. ZIP eligibility, actual charges and timing, physical stock, checkout, order acceptance and delivery were not verified. https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-64gb-memory-2tb-storage",
-      "priceVerifiedOn": "2026-12-11",
+      "priceVerifiedOn": "2026-12-20",
       "tflopsFP8": null,
       "topsINT8": 38,
       "benchmarks": [
@@ -958,8 +946,7 @@
       "extensibilityNote": "Sealed laptop. TB5 MLX cluster (two M5 Max MBPs → 256 GB pool over Thunderbolt 5) is the documented scale-out path; Alex Ziskind's 3-MBP cluster recipe pushes it further.",
       "tflopsFP16": 22,
       "vllmSupport": "community",
-      "priceNote": "On December 11, 2026, Apple US listed one new 16-inch Space Black MacBook Pro M5 Max, standard display, 18-core CPU, 40-core GPU, 128 GB RAM, 2 TB SSD, with the included 140W power adapter for US$6,999 before sales tax. The one-time price was unchanged. Apple estimated 11 to 12 weeks to ship to an example destination. This was not an immediate stock offer. Apple advertised free standard shipping. Tax depends on the destination. ZIP eligibility, actual charges and timing, physical stock, checkout, order acceptance and delivery were not verified. https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage",
-      "priceVerifiedOn": "2026-12-11",
+      "priceVerifiedOn": "2026-12-20",
       "tflopsFP8": null,
       "topsINT8": 38,
       "benchmarks": [
@@ -1018,7 +1005,6 @@
       "bandwidthGBs": 546,
       "priceUSD": 4699,
       "discontinued": true,
-      "priceNote": "128 GB SKU pulled by Apple Mar 2026 — only available refurbished / third-party. The live M4 Max Mac Studio maxes at 64 GB (from $2,499). For a new 128 GB Mac buy new, the current-gen path is the M5 Max MacBook Pro (mbp-m5-max-128, from $5,099 14\" / $5,399 16\"); for 70 B+ desktop use the M3 Ultra 96 GB (mac-studio-m3-ultra-96, $5,299). Sourced benchmarks were measured on 128 GB hardware and are kept as legacy data.",
       "tps": {
         "8b": 84,
         "14b": 55,
@@ -1206,7 +1192,6 @@
       "extensibilityNote": "Sealed individually, but two Mac Studios over Thunderbolt 5 MLX hit a 72 GB pool with ~64 GB/s interconnect — a real cluster path, not just a hack.",
       "tflopsFP16": 17,
       "vllmSupport": "community",
-      "priceNote": "Current Mac Studio entry point on apple.com configurator (M4 Max chip, 14-core CPU / 32-core GPU, 36 GB unified, 512 GB SSD). $2,499 US starting on apple.com configurator (June 2026 DRAM-shortage hike). Successor entry for the discontinued 128 GB tier — the chip is identical, the RAM tier is what changed.",
       "priceVerifiedOn": "2026-08-14",
       "tflopsFP8": null,
       "topsINT8": 38,
@@ -1315,7 +1300,6 @@
       "extensibilityNote": "Sealed individually, but two Mac Studios over Thunderbolt 5 MLX hit a 192 GB pool with ~64 GB/s interconnect — a real cluster path, not just a hack.",
       "tflopsFP16": 36,
       "vllmSupport": "community",
-      "priceNote": "Current Apple-direct M3 Ultra option — apple.com configurator shows 28-core CPU / 60-core GPU / 96 GB unified / 1 TB SSD at $5,299 US starting (June 2026 DRAM-shortage hike, tomshardware.com 'Apple pulls 512GB Mac Studio upgrade option'). Successor entry for the discontinued 256 / 512 GB tiers — same chip, less RAM. Apple has not signalled an M3 Ultra restock above 96 GB; M5 Ultra Mac Studio expected Oct 2026 (Macworld).",
       "priceVerifiedOn": "2026-08-14",
       "tflopsFP8": null,
       "topsINT8": 36,
@@ -1371,7 +1355,6 @@
       "bandwidthGBs": 819,
       "priceUSD": 7999,
       "discontinued": true,
-      "priceNote": "May 2026 — Apple pulled the 256 GB SKU in March 2026 amid the DRAM shortage; configurator now caps the M3 Ultra Mac Studio at 96 GB ($5,299 starting). The +$2,000 256 GB upgrade tier (up from $1,600) is the historical anchor; refurbished / third-party only. (tomshardware.com, macworld.com, 2026-05).",
       "tps": {
         "8b": 110,
         "14b": 70,
@@ -1508,7 +1491,6 @@
       "bandwidthGBs": 819,
       "priceUSD": 14199,
       "discontinued": true,
-      "priceNote": "May 2026 — 512 GB SKU pulled by Apple March 2026 (was $4,000 RAM upgrade tier); refurbished / third-party only. The $14,199 priceUSD is the historical Apple-direct-new anchor kept for comparison — no new price exists as Apple has not signalled a restock; M5 Ultra Mac Studio now expected October 2026 per Macworld. (tomshardware.com, macworld.com, 2026-05).",
       "tps": {
         "8b": 110,
         "14b": 70,
@@ -1656,7 +1638,6 @@
       "rigOverheadUSD": 0,
       "pricedAsOf": "May 2026",
       "discontinued": true,
-      "priceNote": "May 2026 — refurbished / used only. The 512 GB SKU was pulled by Apple in March 2026; a pair currently runs ~$28K-$30K via Apple Refurb stragglers and B&H secondary market. Jeff Geerling's TB5 RDMA cluster (macOS 26.2) is the canonical reference; Reddit u/taylorhou's $25K dual-512 build is the production analog.",
       "tpsNote": "Classes that fit one 512 GB box (120B/235B/671B MoE) reproduce the single-box MLX figures — TB5-sharding a model that fits one box does not speed decode (Q4_K_M, MLX, single-stream; forums.macrumors.com thread 2456559, verified 2025-05-05). The x2's remaining value is CAPACITY: 1T-class models that do not fit a single 512 GB box.",
       "tps": {
         "8b": 110,
@@ -1882,8 +1863,7 @@
           "measuredOn": "2026-07-01",
           "note": "singhajit llama.cpp: 3060 8B Q4 42 t/s; mustafa.net: 45 t/s (7B). 360 GB/s roofline ~72 t/s at 8B Q4, so ~42-45 is the real band. Raising stored 8b 38->42."
         }
-      ],
-      "priceNote": "Sep 2026 - used RTX 3060 12GB market avg $291 (ResalePrices, 309 listings, High confidence, Sep 3, GPUDojo recent used $268), card $291 + ~$600 budget host (rigOverheadUSD) = ~$891. New from $380. (resaleprices.com, gpudojo.com, 2026-09)."
+      ]
     },
     {
       "id": "rtx-3090-24",
@@ -1895,7 +1875,6 @@
       "usableMemoryGB": 23,
       "bandwidthGBs": 936,
       "priceUSD": 1900,
-      "priceNote": "Sep 2026 - used 3090 demand still hot but off its Aug peak: ResalePrices market avg $1,338 (302 listings, +11.3% vs 90 days, Sep 3) vs GPUDojo recent-used reading $1,000 (no used retail offers, new from $1,570). Anchored card $1,200 mid-spread (ResalePrices cautions spike pricing) + ~$700 budget host = ~$1,900. (resaleprices.com, gpudojo.com, 2026-09).",
       "tps": {
         "8b": 90,
         "14b": 50,
@@ -1983,7 +1962,6 @@
       "usableMemoryGB": 100,
       "bandwidthGBs": 85,
       "priceUSD": 3100,
-      "priceNote": "Sep 2026 - DDR5 repriced: used 3090 ~$1,200 (mid of ResalePrices avg $1,338 and GPUDojo recent-used $1,000) + ~$500 host + 96GB DDR5 kit ~$1,400 (WhereIsMyRam: 96GB DDR5-5600 kits from $1,365, avg $1,422, Sep 3, Tom's Hardware index lists 96GB DDR5-6000 at $1,849). AI-driven memory shortage pushed high-capacity kits ~3x since July - re-verify before buying. Total ~$3,100. (resaleprices.com, gpudojo.com, whereismyram.com, tomshardware.com, 2026-09).",
       "tps": {
         "8b": 90,
         "14b": 50,
@@ -2073,7 +2051,6 @@
       "usableMemoryGB": 46,
       "bandwidthGBs": 936,
       "priceUSD": 7999,
-      "priceNote": "US named complete-system reference observed 2026-11-07: Custom Lux PCs CL324325 at $7,999 before destination sales tax. Two certified-refurbished RTX 3090 24GB GPUs share one new-component Core Ultra 9 285K/128GB DDR5-5600/MSI Z890 MPG Carbon WiFi host (advertised x8/x8), 4TB NVMe alternatives and 1600W PSU. Advertised InStock and free shipping are not physical allocation, quantity, destination eligibility, accepted order or fulfilment proof. NVLink is extra-cost and not included. No SSD brand or OS choice is selected. This replaces an unconfirmed $3,400 DIY estimate as the named purchase-price reference, not a like-for-like price increase or a market minimum. Host and cards are bundled with no separately evidenced split. Zero overhead denotes an unsplit prebuilt reference, not a free host. Existing performance figures and published recipes retain their original hardware/workload sources and are not measurements or compatibility certification of CL324325. https://customluxpcs.com/product/dual-rtx-3090/",
       "tps": {
         "8b": 95,
         "14b": 55,
@@ -2165,7 +2142,6 @@
       "usableMemoryGB": 92,
       "bandwidthGBs": 936,
       "priceUSD": 7500,
-      "priceNote": "Sep 2026 - 4x used 3090s at ~$1,200 each (mid of ResalePrices avg $1,338 and GPUDojo recent-used $1,000) + ~$2,700 Threadripper/EPYC host (4x PCIe x16, 1500-1600W PSU, mining frame) = ~$7,500. (resaleprices.com, gpudojo.com, 2026-09).",
       "tps": {
         "8b": 100,
         "14b": 60,
@@ -2268,7 +2244,6 @@
       "usableMemoryGB": 23,
       "bandwidthGBs": 1008,
       "priceUSD": 3200,
-      "priceNote": "Sep 2026 - used 4090s ~$2,500 (ResalePrices avg $2,500 flat, 9 listings Medium, Sep 3, GPUDojo new offers from $3,097 Amazon, low $2,073 offer is a parts-grade listing). Card ~$2,500 + ~$700 host = ~$3,200. Ada EOL supply tightening caps upside. (resaleprices.com, gpudojo.com, 2026-09).",
       "tps": {
         "8b": 130,
         "14b": 75,
@@ -2354,7 +2329,6 @@
       "usableMemoryGB": 130,
       "bandwidthGBs": 90,
       "priceUSD": 5400,
-      "priceNote": "Sep 2026 - used RTX 4090 ~$2,500 (ResalePrices avg $2,500, 9 listings Medium, Sep 3, GPUDojo corroborates low $2,073 parts-grade) + ~$500 host + 128GB DDR5 kit ~$2,400 (Tom's Hardware index, updated Sep 3: DDR5-6400 128GB $2,339 at Amazon, WhereIsMyRam Aug reads $2,530-$2,656). AI-driven DDR5 shortage pushed 128GB kits ~4x since July - re-verify before buying. Total ~$5,400. (resaleprices.com, gpudojo.com, tomshardware.com, whereismyram.com, 2026-09).",
       "tps": {
         "8b": 130,
         "14b": 75,
@@ -2443,7 +2417,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 1792,
       "priceUSD": 6499,
-      "priceNote": "Sep 2026 - cheapest in-stock new 5090 $5,799.99 (GIGABYTE AORUS Stealth ICE 32G, Amazon ASIN B0FFQFN2CT, videocardprices updated Sep 3, eBay used ~$4,500). GDDR7-driven AI demand: card up ~26% from the Aug $4,599 street. Card ~$5,800 + ~$700 host = ~$6,499. (videocardprices.com/card/nvidia-rtx-5090, 2026-09).",
       "priceVerifiedOn": "2026-09-04",
       "tps": {
         "8b": 186,
@@ -2519,7 +2492,6 @@
       "usableMemoryGB": 190,
       "bandwidthGBs": 96,
       "priceUSD": 8750,
-      "priceNote": "Sep 2026 - RTX 5090 $5,800 cheapest in-stock (videocardprices/Amazon, Sep 3) + ~$600 host + 192GB DDR5 ~$2,350 (Tom's Hardware RAM index 'Best U.S. Price' DDR5-6400 128GB $2,339, modified 2026-09-03, scaled to 192GB, Amazon in-stock 192GB kits $2,425-$4,403 NEMIX 4x48GB). NOTE: AI-driven DDR5 shortage - high-capacity kits are the most volatile component of this build, re-verify before buying. Total ~$8,750. (videocardprices.com/card/nvidia-rtx-5090, tomshardware.com/pc-components/ram/ram-price-index-2026, amazon.com, 2026-09).",
       "tps": {
         "8b": 186,
         "14b": 124,
@@ -2612,7 +2584,6 @@
       "usableMemoryGB": 62,
       "bandwidthGBs": 1792,
       "priceUSD": 13000,
-      "priceNote": "Sep 2026 - two in-stock GIGABYTE AORUS Stealth ICE RTX 5090 32G cards were $5,799.99 each at Amazon (ASIN B0FFQFN2CT) on Sep 8. Adding about $1,400 for a dual-GPU chassis with a 1600 W PSU brings the complete build to approximately $13,000. Used-card availability and pricing remain volatile. (videocardprices.com/card/nvidia-rtx-5090, 2026-09-11).",
       "tps": {
         "8b": 200,
         "14b": 140,
@@ -2686,7 +2657,6 @@
       "usableMemoryGB": 23,
       "bandwidthGBs": 347,
       "priceUSD": 730,
-      "priceNote": "Sep 2026 - card $239-$350 used (GPUDojo floor ~$239, updated 2026-09-04, avg ~$280) + blower-mod shroud + ~$400 budget host. Pascal sm_61 being deprecated in CUDA Toolkit 13+. (gpudojo.com/tesla-p40, 2026-09-04).",
       "tps": {
         "8b": 45,
         "14b": 15,
@@ -2767,7 +2737,6 @@
       "usableMemoryGB": 92,
       "bandwidthGBs": 347,
       "priceUSD": 2620,
-      "priceNote": "Sep 2026 - 4× ~$280 cards + EPYC/Threadripper host with 4+ PCIe x16 + 1200 W PSU + blower kits. Classic r/LocalLLaMA homelab. (gpudojo.com/tesla-p40, 2026-09-04).",
       "tps": {
         "8b": 48,
         "14b": 16,
@@ -2854,7 +2823,6 @@
       "usableMemoryGB": 15,
       "bandwidthGBs": 732,
       "priceUSD": 568,
-      "priceNote": "Sep 2026 - card $80-$150 used (GPUDojo floor $80, new $120, updated 2026-09-04, avg ~$118) + blower-mod kit + ~$400 budget host. HBM2 bandwidth is the draw. (gpudojo.com/tesla-p100, 2026-09-04).",
       "tps": {
         "8b": 47,
         "14b": 19,
@@ -2932,7 +2900,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 900,
       "priceUSD": 1139,
-      "priceNote": "Sep 2026 - SXM2 card $639-$775 used (gpupoet.com aggregate 50 live listings $618-$1,298, low end ~$618, checked 2026-09-04) + ~$55 PCIe adapter board + 3D-printed cooling + ~$400 host. Viral mod documented by Tom's Hardware / VideoCardz / Hackaday. Volta sm_70 slated for CUDA 13 deprecation. (gpupoet.com/gpu/shop/nvidia-tesla-v100-32gb, 2026-09-04).",
       "tps": {
         "8b": 85,
         "14b": 50,
@@ -3019,7 +2986,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 608,
       "priceUSD": 2231,
-      "priceNote": "Sep 2026 - card $1,531 cheapest new (ASRock B70 CT, GPU Poet 9/4), open-box $1,450. Up from $1,361. +$700 rig. (gpupoet.com/gpu/shop/intel-arc-pro-b70, 2026-09-04).",
       "tps": {
         "8b": 70,
         "14b": 40,
@@ -3206,7 +3172,6 @@
       "usableMemoryGB": 62,
       "bandwidthGBs": 608,
       "priceUSD": 4062,
-      "priceNote": "Sep 2026 - 2× $1,531 Arc Pro B70 cards (GPU Poet) + ~$1,000 dual-GPU host. (gpupoet.com/gpu/shop/intel-arc-pro-b70, 2026-09-04).",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -3425,7 +3390,6 @@
       "usableMemoryGB": 124,
       "bandwidthGBs": 608,
       "priceUSD": 7624,
-      "priceNote": "Sep 2026 - 4× $1,531 Arc Pro B70 cards (GPU Poet) + ~$1,500 Threadripper host. (gpupoet.com/gpu/shop/intel-arc-pro-b70, 2026-09-04).",
       "tps": {
         "8b": 100,
         "14b": 60,
@@ -3628,7 +3592,6 @@
       "usableMemoryGB": 248,
       "bandwidthGBs": 608,
       "priceUSD": 13788,
-      "priceNote": "Aug 2026 - 8× Arc Pro B70 cards at $1,361 ea. (ASRock B70 CT cheapest NEW, GPU Poet 08/14. Intel reference $949.99 OOS) + ~$2,900 server chassis. Memory-crunch regime pushed B70 street well above launch MSRP. (gpupoet.com, 2026-08).",
       "tps": {
         "8b": 110,
         "14b": 65,
@@ -3840,7 +3803,6 @@
       "priceVerifiedOn": "2026-09-04",
       "tflopsFP8": null,
       "topsINT8": 233,
-      "priceNote": "Sep 2026 — card $369.99 on Amazon (Sparkle Arc B580 Titan OC 12GB, buyable); Newegg LE OOS at $250 MSRP. (amazon.com, 2026-09).",
       "tpsNote": "8b=50 ~ RTX 3060-class under Vulkan (B580 ~ 3060 on llama.cpp per community; 3060 = 50.8 t/s 8B Q4 PMZFX cross-card). NOT yet anchored to a clean B580 8B llama-bench primary - 8b/14b marked community-consensus/unverified-to-primary until found (TODO next run). Vulkan > SYCL on B580 per IPEX-LLM #12991 + llama.cpp #12570. 456 GB/s ceiling: theoretical ~128 t/s on 3.56 GB 7B; real ~40 SYCL -> 45-50 Vulkan."
     },
     {
@@ -3853,7 +3815,6 @@
       "usableMemoryGB": 96,
       "bandwidthGBs": 256,
       "priceUSD": 3099,
-      "priceNote": "September 24, 2026: Bosgame M5 128GB+2TB US variant 46726110675107 (SKU M5 395_128G+2TB / US) is $3,099 and available in Bosgame's first-party Shopify product record. The previous $2,999 observation from August 5 is historical. The $2,899 figure applies only to the AU-plug variant and is not a US-buyable price. Wider Strix Halo offers include GMKtec EVO-X2 128GB/1TB at $3,499.99 sale / $3,999.99 compare-at and 128GB/2TB at $3,649.99 (gmktec.com US Shopify record verified 2026-08-14), Corsair AI Workstation 300 at $3,399, Framework Desktop Max+ 395 128GB at $3,449 (verified 2026-08-05), Beelink GTR9 Pro at $4,399 pre-order and HP Z2 Mini G1a at $3,734 Micro Center / $6,953 CDW. (bosgame.com first-party product record, variant 46726110675107, 2026-09-24)",
       "tps": {
         "8b": 50,
         "14b": 28,
@@ -4005,7 +3966,6 @@
       "usableMemoryGB": 192,
       "bandwidthGBs": 256,
       "priceUSD": 5998,
-      "priceNote": "August 2026 — 2× Bosgame M5 128GB units at ~$2,999 each (US/EU/UK plug, in stock, bosgame.com Shopify vendor record for the 128GB+2TB SKU, live 2026-08-05). Pair cost tracks the lowest US-buyable anchor; per-unit LPDDR5X spread $2,999-$3,999 across OEMs. (bosgame.com vendor record, 2026-08-05).",
       "tps": {
         "8b": 70,
         "14b": 40,
@@ -4138,7 +4098,6 @@
       "priceUSD": 12296,
       "rigOverheadUSD": 300,
       "pricedAsOf": "August 2026",
-      "priceNote": "August 2026 — 4× Bosgame M5 128GB units at ~$2,999 each + a 10 GbE switch (~$300). Cheapest path to 512 GB unified memory, but interconnect is the ceiling — 10 GbE is ~25× slower than the Spark's ConnectX-7. (bosgame.com vendor record, 2026-08-05).",
       "tps": {
         "8b": 95,
         "14b": 55,
@@ -4247,7 +4206,6 @@
       "priceUSD": 24792,
       "rigOverheadUSD": 800,
       "pricedAsOf": "August 2026",
-      "priceNote": "August 2026 — 8× ~$2,999 Bosgame M5 128GB mini-PCs + 25 GbE switch (~$800). Beyond x4 you typically step up to 25 GbE per node to keep the interconnect from collapsing tps further. Total tier still roughly halves $/GB vs the now-discontinued Mac Studio M3 Ultra 512 GB. (bosgame.com vendor record, 2026-08-05).",
       "tps": {
         "8b": 125,
         "14b": 70,
@@ -4358,7 +4316,6 @@
       "usableMemoryGB": 119,
       "bandwidthGBs": 273,
       "priceUSD": 4699,
-      "priceNote": "2026-09-18 NVIDIA marketplace lists the single DGX Spark Founders Edition at $4,699 and out of stock. This is a dated single-unit reference, not an in-stock offer or a cable-included two-pack price. Four-node and eight-node clusters also require a compatible switch and per-node 200G links. Source: https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/ (checked 2026-09-18).",
       "tpsNote": "The 120b_moe baseline (51) is itself a Qwen3.5-122B-A10B measurement (INT4+FP8, vLLM, MTP-2, 262K ctx; NVIDIA DevForum #365639, Apr 2026), but the runtime scaler (seo.ts tpsFor) treats the 120b_moe class as a 5B-active reference, so it rescales that number DOWN to ~26 t/s for the 10B-active Qwen3.5-122B-A10B — double-penalising a figure already measured on that exact model. Qwen3.5-122B-A10B on a single Spark actually measures ~59 tok/s general single-stream decode / ~81 tok/s on real agentic tool-call traffic via DFlash block-speculative decode (INT4 AutoRound + FP8 experts, vLLM 0.23, 262K ctx; NVIDIA DevForum #374328, Jun 2026) -- a spec-decode result the bandwidth-bound size-bucket scaler cannot represent (render fix = a per-model decode override / benchmarks[] reorg). An earlier 88-92 tok/s NVFP4+MTP figure that circulated is unverified (no primary benchmark artifact); NVFP4 underdelivered on this model. Same render gap applies across the GB10 single-box family (asus-ascent-gx10 etc.).",
       "tps": {
         "8b": 90,
@@ -4578,7 +4535,6 @@
       "usableMemoryGB": 240,
       "bandwidthGBs": 273,
       "priceUSD": 13599,
-      "priceNote": "2026-09-18 Newegg listing for exact NVIDIA DGX Spark two-pack 940-54242-0000-100 includes two GB10 units and one connecting cable. Newegg shows $13,599 and out of stock, so this is a dated whole-bundle price reference rather than a buyable offer. The $9,449 Newegg reference verified on 2026-09-04 is historical and no longer the listed price. NVIDIA's separate $4,699 marketplace page is for a single unit and is also out of stock. Sources: https://www.newegg.com/p/2SW-00BW-00001 and https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/ (checked 2026-09-18).",
       "tps": {
         "8b": 140,
         "14b": 90,
@@ -4811,7 +4767,6 @@
       "usableMemoryGB": 488,
       "bandwidthGBs": 273,
       "priceUSD": 20367,
-      "priceNote": "2026-09-18 component-based US reference, not an in-stock cluster offer: four DGX Spark Founders Edition units at NVIDIA's $4,699 listed price ($18,796, currently out of stock), one MikroTik CRS804-4DDQ-hRM 4x400G switch at its $1,295 suggested price, and two NADDOD Q2Q56-400G-CU1 MikroTik-compatible 400G-to-2x200G breakout cables at the US $138 listing each. Each breakout cable connects two Sparks at 200GbE. Total $20,367 before tax and shipping. Availability and checkout totals vary. NVIDIA's four-node playbook requires a QSFP switch and one 200G connection per Spark. Sources: https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/, https://mikrotik.com/product/crs804_ddq, https://www.naddod.com/products/103562.html, and https://build.nvidia.com/spark/multi-sparks-through-switch (checked 2026-09-18).",
       "tps": {
         "8b": 150,
         "14b": 100,
@@ -4984,7 +4939,6 @@
       "priceUSD": 43500,
       "rigOverheadUSD": 0,
       "pricedAsOf": "September 2026 component check",
-      "priceNote": "2026-09-18 conservative planning reference, not a current vendor offer: eight NVIDIA DGX Spark Founders Edition units at $4,699 listed each ($37,592, currently out of stock), one MikroTik CRS804-4DDQ-hRM 4x400G switch at its $1,295 suggested price, and four NADDOD Q2Q56-400G-CU1 compatible 400G-to-2x200G breakout cables at US $138 each ($552) give a $39,439 component subtotal before tax and shipping. Four breakout cables provide eight 200GbE links. The tracked $43,500 includes a $4,061 planning reserve above that subtotal, not a quoted eight-unit bundle or guaranteed landed price. NVIDIA's multi-Spark playbook requires a switch and one link per Spark. MikroTik documents dual-200G breakout. Sources: https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/, https://mikrotik.com/product/crs804_ddq, https://www.naddod.com/products/103562.html, and https://build.nvidia.com/spark/multi-sparks-through-switch (checked 2026-09-18).",
       "tps": {
         "8b": 195,
         "14b": 130,
@@ -5107,7 +5061,6 @@
       "bandwidthGBs": 273,
       "priceUSD": 5899,
       "rigOverheadUSD": 0,
-      "priceNote": "Aug 2026: MSI ships 4 TB EdgeXpert configs: 11SUS (4 TB Gen4) at $5,899 and 13SUS (4 TB Gen5) at $5,999, both ADD TO CART on the MSI-US official store (us-store.msi.com/EdgeXpert). Cheapest buyable US config is the 11SUS (Gen4) at $5,899. The MSI-US store also lists the 12SUS (4 TB Gen5) at $6,049 (Notify Me) and the dual 02SKUS (2-pack) at $12,079 (Add to Cart). Newegg lists the 13SUS (Gen5) from $5,949.99 (Add to Cart), the 12SUS (Gen5) at $6,136.99 and the 02SKUS 2-pack at $11,961.99, both Add to Cart. The 11SUS (N82E16883151779) is a Newegg marketplace listing (seller NothingButSavings), currently out of stock, with no buyable $4,599 offer as of 2026-08-27. NVIDIA marketplace lists the 13SUS at $5,999.99 (Add to Cart). Amazon (13SUS, B0G2P8WTL4) is in stock at $6,139.99 sold by Amazon (only 1 left). The 11SUS Gen4 (B0FWFLZQSC) is currently unavailable on Amazon. Central Computer 11SUS is special-order/unavailable online. CDW 13SUS $6,146.99 (4-6 week wait). Dated GB10 US references are DGX Spark $4,699, Dell $5,394, Lenovo $5,849, MSI $5,899 and ASUS $5,999; the DGX and ASUS references were out of stock on their later checks. EU markup steep: LDLC 4 TB at EUR 4,699 incl. VAT. (msi.com, marketplace.nvidia.com, amazon.com/dp/B0G2P8WTL4, newegg.com, 2026-08-27)",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -5310,7 +5263,6 @@
       "bandwidthGBs": 273,
       "priceUSD": 5999,
       "rigOverheadUSD": 0,
-      "priceNote": "On 2026-09-24, Newegg's exact US 1 TB / 128 GB listing for GX10-GG0010BN (ASUS part 90MS0371-M000A0, Newegg item N82E16859110044) showed $5,999.00, selected 1 TB storage and 128 GB memory, sold and shipped by Newegg, but Out of Stock with Auto Notify rather than Add to Cart. This is a dated unavailable reference, not a current buy-now offer or proof of the cheapest available GB10. Amazon US (B0G1MQYHRD) showed $5,999.99 on the same date. The same exact US SKU was listed by Micro Center at $3,999.99 with one Houston unit on 2026-09-11, then every store was out of stock on 2026-09-14. This is retained only as dated same-SKU price history, not a current comparable offer. The configuration has 128 GB LPDDR5x memory, a 1 TB PCIe Gen4 NVMe SSD, Wi-Fi 7 and a stackable chassis. (newegg.com N82E16859110044, amazon.com B0G1MQYHRD, microcenter.com product 703497, 2026-09-24).",
       "tps": {
         "8b": 85,
         "14b": 52,
@@ -5513,7 +5465,6 @@
       "bandwidthGBs": 273,
       "priceUSD": 5394,
       "rigOverheadUSD": 0,
-      "priceNote": "Aug 2026: live dell.com FCM1253 configurator (2026-08-23): the 1 TB tier is the cheapest buyable US config at $5,394.39 total (selected 4 TB $5,654.39, with the 1 TB option at -$260.00). At $5,394 Dell Pro Max sits below Lenovo PGX ($5,849), MSI EdgeXpert ($5,899) and the later ASUS GX10 dated reference ($5,999), while the DGX Spark dated reference is $4,699. This is a price-reference order, not a claim about current cross-retailer availability. CA configurator only offers the 4 TB tier at C$8,703 (no 1 TB SKU listed standalone). regionPrices.CA tracks the 4 TB figure as the only buyable Canadian config rather than fabricating a 1 TB CAD price. EU pricing is much steeper: dell.de quotes EUR 7,086 incl. VAT for the 4 TB SKU and the 1 TB tier isn't listed in EU consumer channels. Figure ~EUR 6,050 for the smallest available config. The 'enterprise default' GB10 box: ProSupport warranty, polished cooling, NVIDIA DGX OS 7. (dell.com/en-us FCM1253 configurator, live 2026-08-23)",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -5715,7 +5666,6 @@
       "bandwidthGBs": 273,
       "priceUSD": 5859,
       "rigOverheadUSD": 0,
-      "priceNote": "Lenovo US offer observed 2026-11-02: $5,859 for one ThinkStation PGX 30KL0002US with GB10, 128 GB LPDDR5X, 1 TB TLC Opal SSD, 240W adapter and One Year Premier support. InStock/Add To Cart and free delivery are advertised, not physical allocation or accepted checkout. The archived \"Tue. Apr 06 - Thu. Apr 08\" and later \"Wed. Apr 07 - Fri. Apr 09\" delivery displays omit the year. Neither is a November delivery promise. Destination tax, ZIP eligibility, quantity and fulfilment remain unverified. Optional peripherals, a second unit and ConnectX-7 cable are excluded. https://www.lenovo.com/us/en/p/workstations/thinkstation-p-series/lenovo-thinkstation-pgx-sff/30kl0002us",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -5916,7 +5866,6 @@
       "bandwidthGBs": 300,
       "priceUSD": null,
       "comingSoon": true,
-      "priceNote": "June 2026 — announced June 1 at Computex 2026, no MSRP yet; OEM systems (Microsoft, Dell, HP, ASUS, Lenovo, MSI) expected later in 2026, with 30+ laptops and 10+ desktops in the first wave. Same core platform as the DGX Spark (GB10) minus its ConnectX-7 networking: 20-core Arm CPU (10× Cortex-X925 + 10× Cortex-A725, up to 4.1 GHz), Blackwell GPU with 6,144 shader cores, up to 128 GB unified memory @ 300 GB/s (the ~300 GB/s is the unified LPDDR5X memory bandwidth that limits token generation; the 600 GB/s quoted in some spec tables is the NVLink-C2C CPU↔GPU interconnect inside the package, a different metric — not memory bandwidth), Windows-first with the full RTX stack. Fill in priceUSD / tps / pp and drop the comingSoon flag once OEM listings and review benchmarks land. (nvidia.com/en-us/products/rtx-spark, techpowerup.com hands-on 2026-08-04: 307 GB/s @ 9600 MT/s; tomshardware.com, storagereview.com, nvidianews.nvidia.com, 2026-06).",
       "tps": {
         "8b": null,
         "14b": null,
@@ -6161,7 +6110,6 @@
       "priceUSD": 40000,
       "rigOverheadUSD": 3500,
       "pricedAsOf": "June 2026",
-      "priceNote": "June 2026 — GPU.fm marketplace lists H200 141GB SXM5 from $39,999 (2-week lead). Bumped from $36,000 → $40,000 to anchor on the current public marketplace figure. Reseller / SHI quotes still range $35K-$45K through authorized partners. Steady demand keeps prices firmly above H100 ($30K). 600-700 W configurable TDP.",
       "tps": {
         "8b": 335,
         "14b": 210,
@@ -6257,7 +6205,6 @@
       "priceUSD": 380000,
       "rigOverheadUSD": 0,
       "pricedAsOf": "May 2026",
-      "priceNote": "May 2026 — NVIDIA DGX H200 list $350K-$500K through authorized DGX-ready partners (Runpod, itctshop, SHI). IntuitionLabs anchors 8× H200 board pricing at ~$315K BOM, with full DGX integration premium bringing assembled systems to $350K-$400K typical. The reference 100B+ inference rig of 2025-2026.",
       "tps": {
         "8b": 560,
         "14b": 390,
@@ -6356,7 +6303,6 @@
       "priceUSD": 47000,
       "rigOverheadUSD": 5000,
       "pricedAsOf": "May 2026",
-      "priceNote": "May 2026 — single B200 SXM / PCIe runs $45K-$50K through authorized partners (Northflank, gpu.fm). IntuitionLabs / Epoch AI peg $30K-$50K depending on volume. B200 BOM is ~$6,400 with 84% NVIDIA margin (Silicon Analysts). 1000 W TDP requires liquid cooling. Backordered with ~3.6M-unit queue. NVIDIA datasheet lists 180-192 GB depending on SKU; SXM ships 192 GB, PCIe / 'lite' variants 180 GB.",
       "tps": {
         "8b": 360,
         "14b": 225,
@@ -6439,7 +6385,6 @@
       "priceUSD": 562154.09,
       "rigOverheadUSD": 0,
       "pricedAsOf": "2026-11-02",
-      "priceNote": "Broadberry US configured RFQ reference observed 2026-11-02: $562,154.09 excluding sales tax for one complete DGX B200 appliance with 8 Blackwell GPUs and 1,440 GB GPU memory, two Xeon 8570 CPUs, 4 TB host DDR5, 2 x 1.92 TB M.2 and 8 x 3.84 TB NVMe storage, selected 3-year Business Standard support and US kit. Installation depends on quantity criteria. Shipping, handling and destination taxes are excluded. Physical stock, a separate condition statement, accepted quote/order, delivery and final destination total remain unverified. This replaces a prior estimate with this configured reference, not a uniform MSRP, like-for-like inflation claim or buy-now price. https://www.broadberry.com/xeon-scalable-processor-gen4-rackmount-servers/nvidia-dgx-b200",
       "tps": {
         "8b": 600,
         "14b": 420,
@@ -6520,7 +6465,6 @@
       "usableMemoryGB": 46,
       "bandwidthGBs": 768,
       "priceUSD": null,
-      "priceNote": "Complete USD workstation price unverified. IPC Store's $4,739 quote on 2026-08-14 was for one PNY RTX A6000 graphics card, not a host system; the separate $900 rig allowance has no verified compatible BOM or vendor system offer. Do not treat the card quote as a whole-build total. Request a complete-system quote before buying.",
       "tps": {
         "8b": 75,
         "14b": 42,
@@ -6607,7 +6551,6 @@
       "usableMemoryGB": 46,
       "bandwidthGBs": 960,
       "priceUSD": null,
-      "priceNote": "Complete USD workstation price unverified. CDW's $8,662.99 quote on 2026-08-14 was for one PNY RTX 6000 Ada graphics card (VCNRTX6000ADA-PB), not a host system. The separate $1,000 rig allowance has no verified compatible BOM or vendor system offer. Request a complete-system quote before buying.",
       "tps": {
         "8b": 110,
         "14b": 65,
@@ -6685,7 +6628,6 @@
       "bandwidthGBs": 1792,
       "priceUSD": 18000,
       "pricedAsOf": "Sep 2026",
-      "priceNote": "Sep 2026 - NVIDIA lists the RTX PRO 6000 Blackwell Workstation Edition, exact MPN 900-5G144-2500-000, at $16,000 and Out Of Stock. Adding the unchanged ~$2,000 host allowance gives an $18,000 whole-system reference. (marketplace.nvidia.com/en-us/enterprise/laptops-workstations/nvidia-rtx-pro-6000-blackwell-workstation-edition/, verified 2026-09-12).",
       "tps": {
         "8b": 200,
         "14b": 140,
@@ -6768,7 +6710,6 @@
       "bandwidthGBs": 1344,
       "priceUSD": 8100,
       "pricedAsOf": "May 2026",
-      "priceNote": "Aug 2026 - $6,299.99 card (Newegg NVIDIA OEM, sold by Newegg. up from $5,999.99 as line repriced) + ~$1,800 workstation chassis. NVIDIA MSRP $4,199 rarely seen. (newegg.com, 2026-08).",
       "tps": {
         "8b": null,
         "14b": null,
@@ -6842,7 +6783,6 @@
       "bandwidthGBs": 1792,
       "priceUSD": 34500,
       "pricedAsOf": "Sep 2026",
-      "priceNote": "Sep 2026 - 2 x $16,000 RTX PRO 6000 Blackwell Workstation Edition cards, exact MPN 900-5G144-2500-000, plus the unchanged ~$2,500 host allowance = $34,500 whole-system. NVIDIA lists the exact card Out Of Stock. (marketplace.nvidia.com/en-us/enterprise/laptops-workstations/nvidia-rtx-pro-6000-blackwell-workstation-edition/, verified 2026-09-12).",
       "tps": {
         "8b": 220,
         "14b": 160,
@@ -6977,7 +6917,6 @@
       "priceUSD": 68000,
       "rigOverheadUSD": 4000,
       "pricedAsOf": "Sep 2026",
-      "priceNote": "Sep 2026 - 4 x $16,000 RTX PRO 6000 Blackwell Workstation Edition cards, exact MPN 900-5G144-2500-000, plus the unchanged ~$4,000 workstation chassis allowance = $68,000 whole-system. NVIDIA lists the exact card Out Of Stock. (marketplace.nvidia.com/en-us/enterprise/laptops-workstations/nvidia-rtx-pro-6000-blackwell-workstation-edition/, verified 2026-09-12).",
       "tps": {
         "8b": 320,
         "14b": 230,
@@ -7103,7 +7042,6 @@
       "priceUSD": 135556,
       "rigOverheadUSD": 8000,
       "pricedAsOf": "May 2026",
-      "priceNote": "Aug 2026 - 8× $15,944.54 Server Edition cards (SabrePC in stock. down from $17,895.22) + ~$8K dual-EPYC 4U GPU server = $135,556. (sabrepc.com, 2026-08).",
       "tps": {
         "8b": 420,
         "14b": 310,
@@ -7215,7 +7153,6 @@
       "priceUSD": 207334,
       "rigOverheadUSD": 16000,
       "pricedAsOf": "May 2026",
-      "priceNote": "Aug 2026 - 12× $15,944.54 Server Edition cards (SabrePC in stock) + dual-chassis 4U + GPU server + 200 GbE RoCE fabric ~$16K = $207,334. (sabrepc.com, 2026-08).",
       "tps": {
         "8b": 460,
         "14b": 340,
@@ -7290,7 +7227,6 @@
       "usableMemoryGB": 46,
       "bandwidthGBs": 864,
       "priceUSD": 5099,
-      "priceNote": "Sep 2026 - card $3,899 cheapest new (Amazon, valid to 09/19, GPUDojo JSON-LD), W7800-style $3,700 eBay NEW listing gone, used from $2,999.99. Back to $3,899 anchor. +$1,200 rig. (gpudojo.com/radeon-pro-w7900, 2026-09-04).",
       "tps": {
         "8b": 70,
         "14b": 40,
@@ -7358,7 +7294,6 @@
       "usableMemoryGB": 92,
       "bandwidthGBs": 864,
       "priceUSD": 9398,
-      "priceNote": "Sep 2026 - 2× $3,899 W7900 cards (Amazon, GPUDojo JSON-LD) + ~$1,600 dual-GPU workstation chassis. (gpudojo.com/radeon-pro-w7900, 2026-09-04).",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -7427,7 +7362,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 576,
       "priceUSD": 2399,
-      "priceNote": "Aug 2026 - card $1,699 cheapest new (eBay). Amazon NEW $2,356, Newegg $2,723 (GPUDojo 8/14). $1,360 clearance long expired. +$700 rig. (gpudojo.com/radeon-pro-w7800).",
       "tps": {
         "8b": 58,
         "14b": 32,
@@ -7493,7 +7427,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 640,
       "priceUSD": 2400,
-      "priceNote": "Sep 2026 - card $1,700 cheapest new (AMD Creator, Amazon as-of 09/03/2026 via GPU Poet, 13 listings). Cheap stock returning - down from $2,017 (8/14). +$700 single-GPU rig. (gpupoet.com/gpu/shop/amd-radeon-ai-pro-r9700, 2026-09-04).",
       "tps": {
         "8b": 77,
         "14b": 45,
@@ -7603,7 +7536,6 @@
       "usableMemoryGB": 62,
       "bandwidthGBs": 640,
       "priceUSD": 4400,
-      "priceNote": "Sep 2026 - 2× $1,700 R9700 cards (Amazon as-of 09/03/2026 via GPU Poet) + ~$1,000 dual-GPU host. (gpupoet.com/gpu/shop/amd-radeon-ai-pro-r9700, 2026-09-04).",
       "tps": {
         "8b": 90,
         "14b": 55,
@@ -7720,7 +7652,6 @@
       "usableMemoryGB": 15,
       "bandwidthGBs": 645,
       "priceUSD": 1500,
-      "priceNote": "Sep 2026 — RX 9070 XT card $798.65 on Amazon (PowerColor Reaper 16G, buyable) + ~$700 ATX host. MSRP $599. (amazon.com, 2026-09).",
       "tps": {
         "8b": 78,
         "14b": 44,
@@ -7793,7 +7724,6 @@
       "usableMemoryGB": 188,
       "bandwidthGBs": 5300,
       "priceUSD": 30000,
-      "priceNote": "June 2026 — GPU.fm lists the MI300X 192 GB HBM3 OAM module from $29,999; we round to $30,000 as the single-card-plus-host figure. Up from a stored $22,000 (-27 %) — AMD's flagship Instinct still sells via OEM-quote channels (Supermicro / Dell PowerEdge / Hot Aisle) so price discovery is thin; GPU.fm is the most public marketplace anchor.",
       "tps": {
         "8b": 260,
         "14b": 170,
@@ -7884,7 +7814,6 @@
       "priceUSD": 25000,
       "rigOverheadUSD": 0,
       "pricedAsOf": "May 2026",
-      "priceNote": "May 2026 — MI325X OAM module street $22K-$26K via system integrators (ICD Data Center, supermicro reference quotes); not sold standalone retail. Same CDNA3 compute as MI300X, +33 % memory and +13 % bandwidth. DigitalOcean / TensorWave / Vultr clouds list it at $1.95-$2.29/hr — pricing dropped 33 % since July 2025.",
       "tps": {
         "8b": 335,
         "14b": 220,
@@ -7964,7 +7893,6 @@
       "priceUSD": 28000,
       "rigOverheadUSD": 0,
       "pricedAsOf": "May 2026",
-      "priceNote": "May 2026 — MI355X street $25K-$30K via OEMs (Dell PowerEdge XE9712, Supermicro AS-8126GS), per HSBC analyst forecast / UBS target raise. Launched June 2025, CDNA4 + FP4 / FP6, 1400 W TDP (liquid-cool only), 288 GB HBM3e at 8 TB/s. AMD claims FP4 inference beats B200 on Llama-3.1-405B and DeepSeek R1.",
       "tps": {
         "8b": 420,
         "14b": 270,
@@ -8053,7 +7981,6 @@
       "usableMemoryGB": 31,
       "bandwidthGBs": 1024,
       "priceUSD": 1000,
-      "priceNote": "Aug 2026 - used MI50 32GB card street $549-$660 on eBay (cloud_storage_corp 79 sold @$659, jiawen2018 @$589, coretechmart @$620). +~$400 host. Well above the $150-250 card range in the old note - MI50 became the community vLLM-gfx906 budget build, demand pushed used cards up. rigOverhead $400 => card ~$600. Source: ebay.com/sch/i.html?_nkw=AMD+Instinct+MI50+32GB",
       "tps": {
         "8b": 71,
         "14b": 38,
@@ -8138,7 +8065,6 @@
       "usableMemoryGB": 122,
       "bandwidthGBs": 1024,
       "priceUSD": 3900,
-      "priceNote": "Aug 2026. Four used MI50 32 GB cards at about $600 each add $2,400 to an approximately $1,500 EPYC or Threadripper host. The cited eBay listings ranged from $549 to $660 per card. Source: ebay.com/sch/i.html?_nkw=AMD+Instinct+MI50+32GB",
       "tps": {
         "8b": 72,
         "14b": 38,
@@ -8289,8 +8215,7 @@
       "priceVerifiedOn": "2026-06-27",
       "tflopsFP8": null,
       "topsINT8": 1464,
-      "discontinued": true,
-      "priceNote": "Jun 2026 — discontinued at tinycorp.myshopify.com. tinycorp store no longer ships the 6× 7900 XTX configuration; v2 is the current shipping SKU. Successor: $12,000 v2 (4× RX 9070 XT, 32-core EPYC, 128 GB RAM, 2 TB NVMe)."
+      "discontinued": true
     },
     {
       "id": "tinybox-green",
@@ -8366,7 +8291,6 @@
       "tflopsFP8": 3964,
       "topsINT8": null,
       "discontinued": true,
-      "priceNote": "Jun 2026 — discontinued at tinycorp.myshopify.com. tinycorp store no longer ships the 6× 4090 configuration; v2 (RTX 5090 / RTX Pro 6000 Blackwell) is the current shipping SKU. Successor: $90,000 v2 (4× RTX 5090, 192 GB RAM, 4 TB RAID) or the Blackwell-Pro variant at $75,000.",
       "tpsNote": "6x4090 box (tinygrad default; CUDA story identical to a single 4090). Stored tps are bandwidth-scaled from single-4090 (1008 GB/s each); no re-openable tinygrad first-party single-recipe throughput table found this run, so the 6-card numbers below are UNVERIFIED as a shipped recipe. tinycorp/docs.tinygrad.org/tinybox is primary; DEV.to (early 2026) cites 70B 4-bit ~25-40 t/s on tinybox green."
     },
     {
@@ -8379,7 +8303,6 @@
       "usableMemoryGB": 124,
       "bandwidthGBs": 1792,
       "priceUSD": 51000,
-      "priceNote": "Aug 2026. Vendor-direct price is $51,000 on tinycorp.myshopify.com, with add-to-cart availability verified during the store audit. The green v2 contains four RTX 5090 GPUs.",
       "tps": {
         "8b": 260,
         "14b": 170,
@@ -8545,7 +8468,6 @@
       "tflopsFP8": 5285,
       "topsINT8": null,
       "discontinued": true,
-      "priceNote": "Jun 2026 — discontinued at tinycorp.myshopify.com. tinycorp store no longer ships the 8× 4090 configuration; v2 is the current shipping SKU. Successor: $90,000 v2 (8× RTX 5090 / RTX Pro 6000 Blackwell, 2× 128-core EPYC GENOA, 384 GB RAM, 4× 2000 W PSUs).",
       "tpsNote": "CAUTION: hardware is 8x RTX 4090 (Ada), NOT Hopper — softwareStack 'CUDA (Hopper)' is a MISLABEL (reported CROSS-SLICE). No Hopper recipe applies. tps left unverified (legacy Q4 single-stream estimates, no re-openable source this run)."
     },
     {
@@ -8558,8 +8480,7 @@
       "bandwidthGBs": 307,
       "rigOverheadUSD": 0,
       "priceUSD": 3199,
-      "priceNote": "M5 Pro 18-core CPU / 20-core GPU / 64 GB unified / 1 TB SSD. Retained Apple US configured price $3,199, source date 2026-09-21, SKU MHQU4LL/A. Current orderability and delivery estimate are unverified.",
-      "priceVerifiedOn": "2026-09-21",
+      "priceVerifiedOn": "2026-12-20",
       "tps": {
         "8b": null,
         "14b": null,
@@ -8613,8 +8534,7 @@
       "bandwidthGBs": 170,
       "rigOverheadUSD": 0,
       "priceUSD": 1799,
-      "priceNote": "M6 12-core CPU / 12-core GPU / 32 GB unified / 1 TB SSD. Retained Apple US configured price $1,799, source date 2026-09-21, SKU MHQV4LL/A. Current orderability and delivery estimate are unverified.",
-      "priceVerifiedOn": "2026-09-21",
+      "priceVerifiedOn": "2026-12-20",
       "tps": {
         "8b": null,
         "14b": null,
@@ -8668,8 +8588,7 @@
       "bandwidthGBs": 614,
       "rigOverheadUSD": 0,
       "priceUSD": 5399,
-      "priceNote": "M5 Max 18-core CPU / 40-core GPU / 128 GB unified / 1 TB SSD. Retained Apple US configured price $5,399, source date 2026-09-21. Current orderability and delivery estimate are unverified.",
-      "priceVerifiedOn": "2026-09-21",
+      "priceVerifiedOn": "2026-12-20",
       "tps": {
         "8b": null,
         "14b": null,
@@ -8730,7 +8649,6 @@
       "specCheckedOn": "2026-12-13",
       "priceUSD": null,
       "priceVerifiedOn": null,
-      "priceNote": "AMD lists this US developer system with 192 GB of unified memory and a 2 TB SSD. No verified current offer is available for this configuration here.",
       "tps": {
         "8b": null,
         "14b": null,
@@ -8788,752 +8706,8 @@
   "_coverage": {
     "scope": "partial-price-release",
     "catalogEvidenceThrough": "2026-09-24",
-    "sourceObservationDate": "2026-11-07",
-    "updated": [
-      {
-        "buildId": "mac-mini-m4-24",
-        "region": "USD",
-        "price": 1399,
-        "currency": "USD",
-        "sourceUrl": "https://www.amazon.com/dp/B0DLBV145M",
-        "accessedAt": "2026-11-07",
-        "sourceCountry": "US",
-        "sourceSKU": "MCYT4LL/A",
-        "asin": "B0DLBV145M",
-        "configuration": "MCYT4LL/A; M4 10CPU/10GPU; 24GB RAM; 512GB SSD; one NEW complete desktop; without AppleCare+; one-time cash",
-        "seller": "DataVision Computer Video",
-        "shipper": "DataVision Computer Video",
-        "condition": "NEW selected buying option",
-        "quantity": 1,
-        "destination": "Herndon 20170, US",
-        "availability": "In Stock advertised for the captured destination; physical allocation and other destinations unverified",
-        "taxIncluded": false,
-        "physicalStockVerified": false,
-        "checkoutVerified": false,
-        "shipping": {
-          "country": "US",
-          "currency": "USD",
-          "price": 0,
-          "advertised": true,
-          "checkoutVerified": false
-        },
-        "deliveryWindowQualification": "FREE delivery Monday, November 16 was advertised, not an accepted-order or fulfilment guarantee.",
-        "referenceBasis": "Selected named US seller offer, not market minimum or a universal manufacturer MSRP. The retained USD999 was not qualified as an available like-for-like offer."
-      },
-      {
-        "buildId": "rtx-3090-x2",
-        "region": "USD",
-        "price": 7999,
-        "currency": "USD",
-        "sourceCountry": "US",
-        "sourceSKU": "CL324325",
-        "seller": "Custom Lux PCs",
-        "accessedAt": "2026-11-07T19:06:38.334323+00:00",
-        "configuration": "CL324325; one complete computer; 2 x RTX 3090 24GB; one Core Ultra 9 285K / 128GB DDR5-5600 / MSI Z890 MPG Carbon WiFi (advertised x8/x8) / 4TB NVMe alternatives / 1600W / Antec C8 / 360mm AIO host",
-        "quantity": 1,
-        "gpuQuantity": 2,
-        "sharedHost": true,
-        "condition": "Mixed: certified-refurbished GPUs, all other components new",
-        "scope": "complete-system",
-        "taxIncluded": false,
-        "sourceUrl": "https://customluxpcs.com/product/dual-rtx-3090/",
-        "availability": "Advertised InStock; physical allocation, quantity, destination order and fulfilment unverified",
-        "physicalStockVerified": false,
-        "checkoutVerified": false,
-        "shipping": {
-          "country": "US",
-          "currency": "USD",
-          "price": 0,
-          "advertised": true,
-          "checkoutVerified": false
-        },
-        "nvlinkIncluded": false,
-        "nvlinkQualification": "Additional-cost customization; no surcharge selected",
-        "storageQualification": "4TB Samsung/WD/Crucial alternatives; no brand selected",
-        "osQualification": "Ubuntu24.04LTS or Windows11Pro advertised; no choice submitted",
-        "hostPricing": "Host and cards are bundled, not separately priced. No separate component or host price is established.",
-        "referenceBasis": "Selected named supplier purchase reference for the generic dual-3090 GPU profile, replacing an unconfirmed DIY estimate; not same-BOM inflation, market minimum, recipe compatibility or supplier benchmark certification.",
-        "performanceQualification": "Existing measurements and launch recipes retain their separate published source hosts, software, quant, context and concurrency. No CL324325 measurement is supplied."
-      }
-    ],
-    "confirmed": [],
-    "retainedCoverage": [
-      {
-        "scope": "partial-price-release",
-        "catalogEvidenceThrough": "2026-09-24",
-        "sourceObservationDate": "2026-11-02",
-        "updated": [
-          {
-            "buildId": "lenovo-thinkstation-pgx",
-            "region": "USD",
-            "price": 5859,
-            "currency": "USD",
-            "sourceUrl": "https://www.lenovo.com/us/en/p/workstations/thinkstation-p-series/lenovo-thinkstation-pgx-sff/30kl0002us",
-            "accessedAt": "2026-11-02T05:14:56Z",
-            "sourceCountry": "US",
-            "configuration": "30KL0002US;GB10/128GB LPDDR5X/1TB TLC Opal/240W/OneYearPremier",
-            "taxIncluded": null,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "availability": "Advertised InStock/AddToCart with yearless Apr6–8 and Apr7–9 delivery windows; year/fulfilment unresolved",
-            "sourceSKU": "30KL0002US",
-            "condition": "NewCondition advertised, not independently inspected",
-            "deliveryWindowQualification": "Archived Tue. Apr 06 - Thu. Apr 08 and later Wed. Apr 07 - Fri. Apr 09 omit the year. Neither establishes November fulfilment."
-          },
-          {
-            "buildId": "b200-x8",
-            "region": "USD",
-            "price": 562154.09,
-            "currency": "USD",
-            "sourceUrl": "https://www.broadberry.com/xeon-scalable-processor-gen4-rackmount-servers/nvidia-dgx-b200",
-            "accessedAt": "2026-11-02T05:13:44.344897+00:00",
-            "sourceCountry": "US",
-            "configuration": "DGX B200;8Blackwell/1440GB,2xXeon8570,4TBDDR5,2x1.92TBM2+8x3.84TBNVMe;3yrBusinessStandardSupport;installationQuantityCriteriaApply;USkit/powercable",
-            "availability": "RequestQuote;physicalstock/finalfulfilmentnotverified",
-            "taxIncluded": false,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "referenceBasis": "One complete configured RFQ appliance, not a uniform MSRP or same-BOM movement",
-            "independentSourceObservedAt": "2026-11-02T08:30:44Z",
-            "condition": "Separate condition statement unverified",
-            "shippingHandlingIncluded": false
-          }
-        ],
-        "confirmed": [
-          {
-            "buildId": "mba-m5-16",
-            "region": "USD",
-            "price": 1299,
-            "currency": "USD",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-            "accessedAt": "2026-11-02T05:14:20Z",
-            "sourceCountry": "US",
-            "configuration": "MDH74LL/A;13-inch Silver M5/10CPU8GPU/16GB512GB/default40W Dynamic60WMax",
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "taxIncluded": null,
-            "powerAdapterIncluded": true,
-            "powerAdapter": "40W Dynamic Power Adapter with 60W Max",
-            "shipping": {
-              "country": "US",
-              "currency": "USD",
-              "price": 0,
-              "checkoutVerified": false
-            },
-            "condition": "New Apple factory configuration",
-            "availability": "Published selected configuration. Physical inventory, ZIP eligibility, checkout and fulfilment unverified.",
-            "sourceSKU": "MDH74LL/A"
-          },
-          {
-            "buildId": "mbp-m5-max-128",
-            "region": "USD",
-            "price": 6999,
-            "currency": "USD",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage",
-            "accessedAt": "2026-11-02T05:14:34Z",
-            "sourceCountry": "US",
-            "configuration": "16-inch Space Black standard display/M5Max18CPU40GPU/128GB2TB/default140W",
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "taxIncluded": null,
-            "powerAdapterIncluded": true,
-            "powerAdapter": "140W USB-C Power Adapter",
-            "shipping": {
-              "country": "US",
-              "currency": "USD",
-              "price": 0,
-              "checkoutVerified": false
-            },
-            "condition": "New Apple factory configuration",
-            "availability": "Published selected configuration. Physical inventory, ZIP eligibility, checkout and fulfilment unverified.",
-            "sourceSKU": "Z1N1+CL4P+CL50+CL53+CL68+CL6D+CL6G+CL6P+CL7C+CL7D"
-          }
-        ],
-        "releaseDate": "2026-11-03",
-        "snapshotDateBasis": "Package snapshot dated November 3. The selected offers were observed on November 2. Source observation dates are not publication, destination checkout or delivery dates.",
-        "retainedPriceRows": 75,
-        "retainedPricesReverified": false,
-        "modelsReverified": false,
-        "recipesReverified": false,
-        "unverified": [
-          {
-            "buildId": "mba-m4-16",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "mbp-m4-max-64",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "mbp-m4-pro-48",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "mbp-m5-max-64",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "mbp-m5-pro-48",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "asus-ascent-gx10",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "dell-pro-max-gb10",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "dgx-spark-128",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "dgx-spark-x2",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "dgx-spark-x4",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "dgx-spark-x8",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "amd-mi300x-192",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "amd-mi325x-256",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "amd-mi355x-288",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "amd-mi50-32",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "amd-mi50-x4",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "b200-180",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "h100-80",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          },
-          {
-            "buildId": "h100-x8",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "Retained reference, not reverified by this partial release."
-          }
-        ],
-        "deferred": [
-          {
-            "buildId": "h200-x8",
-            "region": "USD",
-            "status": "DEFERRED",
-            "note": "Separate configured RFQ reference remains unreviewed and is not adopted in this partial."
-          }
-        ],
-        "readerScope": {
-          "confirmedRegionKeys": [
-            "USD"
-          ],
-          "confirmedCountry": "US",
-          "otherNationalOverridesReverified": false,
-          "convertedFallbacksReverified": false,
-          "destinationCheckoutTaxVerified": false,
-          "crossBorderDeliveryVerified": false,
-          "note": "Four US references only. Retained country overrides and FX-derived fallbacks are not new domestic quotes."
-        },
-        "note": "Two unchanged selected Apple US references were confirmed. The Lenovo US reference is corrected from $5,849 to $5,859 with unresolved yearless delivery estimates. The DGX B200 estimate is replaced by one configured $562,154.09 US RFQ reference excluding sales tax, shipping and handling. No physical stock, destination checkout, fulfilled order, other national offer, model, measurement or recipe is newly verified.",
-        "retainedCoverage": [
-          {
-            "scope": "partial-price-release",
-            "releaseDate": "2026-11-01",
-            "sourceObservationDate": "2026-10-31",
-            "snapshotDateBasis": "Snapshot dated November 1. The US offer was observed on October 31. Other prices retain their cited observation dates.",
-            "catalogEvidenceThrough": "2026-09-24",
-            "updated": [],
-            "confirmed": [
-              {
-                "buildId": "mba-m5-16",
-                "region": "USD",
-                "price": 1299,
-                "currency": "USD",
-                "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-                "accessedAt": "2026-10-31T19:53:40.703603+00:00",
-                "sourceSKU": "MDH74LL/A",
-                "sourceCountry": "US",
-                "configuration": "13-inch Silver M5, 10-core CPU / 8-core GPU, 16 GB RAM, 512 GB SSD, factory base",
-                "condition": "New Apple factory configuration",
-                "taxIncluded": null,
-                "shipping": {
-                  "country": "US",
-                  "currency": "USD",
-                  "price": 0,
-                  "checkoutVerified": false
-                },
-                "powerAdapterIncluded": true,
-                "powerAdapter": "40W Dynamic Power Adapter with 60W Max, option 065-CLJ7",
-                "availability": "Published complete base offer. Physical stock, destination checkout and fulfilment not independently verified."
-              }
-            ],
-            "retainedPriceRows": 75,
-            "retainedPricesReverified": false,
-            "modelsReverified": false,
-            "recipesReverified": false,
-            "unverified": [
-              {
-                "buildId": "mba-m4-16",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              },
-              {
-                "buildId": "mbp-m4-max-64",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              },
-              {
-                "buildId": "mbp-m4-pro-48",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              },
-              {
-                "buildId": "mbp-m5-max-128",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              },
-              {
-                "buildId": "mbp-m5-max-64",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              },
-              {
-                "buildId": "mbp-m5-pro-48",
-                "region": "USD",
-                "status": "UNVERIFIED"
-              }
-            ],
-            "readerScope": {
-              "confirmedRegionKeys": [
-                "USD"
-              ],
-              "confirmedCountry": "US",
-              "otherNationalOverridesReverified": false,
-              "convertedFallbacksReverified": false,
-              "destinationCheckoutTaxVerified": false,
-              "crossBorderDeliveryVerified": false
-            },
-            "note": "One unchanged US MacBook Air factory-base price was confirmed against the October 31 offer. November 1 is the package snapshot date, not a new source observation. Other countries, configurations, prices, models and recipes retain their prior evidence. Advertised shipping is not verified destination tax, stock, checkout or delivery.",
-            "retainedCoverage": [
-              {
-                "scope": "partial-price-release",
-                "releaseDate": "2026-10-31",
-                "catalogEvidenceThrough": "2026-09-24",
-                "updated": [],
-                "confirmed": [
-                  {
-                    "buildId": "mba-m5-16",
-                    "region": "EU",
-                    "price": 1399,
-                    "currency": "EUR",
-                    "sourceUrl": "https://www.apple.com/de/shop/buy-mac/macbook-air/13-zoll-mitternacht-m5-chip-10%E2%80%91core-cpu-8%E2%80%91core-gpu-16-gb-arbeitsspeicher-512gb-speicher",
-                    "accessedAt": "2026-10-31T14:30:51.977574Z",
-                    "sourceSKU": "MDHE4D/A",
-                    "sourceCountry": "DE",
-                    "configuration": "13-inch M5, 10-core CPU / 8-core GPU, 16 GB RAM, 512 GB SSD, Midnight, German keyboard",
-                    "condition": "New Apple device",
-                    "taxIncluded": true,
-                    "taxRatePercent": 19,
-                    "shipping": {
-                      "country": "DE",
-                      "currency": "EUR",
-                      "price": 0,
-                      "checkoutVerified": false
-                    },
-                    "powerAdapterIncluded": false,
-                    "availability": "Published selectable vendor offer; physical stock and local delivery not independently verified.",
-                    "purchaseTerms": "Published device-only offer."
-                  },
-                  {
-                    "buildId": "mbp-m5-pro-48",
-                    "region": "EU",
-                    "price": 3809,
-                    "currency": "EUR",
-                    "sourceUrl": "https://www.macconsultshop.de/apple/macbook-pro-14-m5-pro/standardglas/1tb/macbook-pro-14-m5-pro-1820-core-48gb1tb-ssdkein-netzteil-space-schwarz.html",
-                    "accessedAt": "2026-10-31T14:30:51.977574Z",
-                    "sourceSKU": "Z1ML_13867_DE_CTO",
-                    "sourceCountry": "DE",
-                    "configuration": "14-inch M5 Pro, 18-core CPU / 20-core GPU, 48 GB RAM, 1 TB SSD, standard glass, Space Black, German keyboard",
-                    "condition": "NewCondition advertised by merchant",
-                    "taxIncluded": true,
-                    "taxRatePercent": 19,
-                    "shipping": {
-                      "country": "DE",
-                      "currency": "EUR",
-                      "price": 0,
-                      "checkoutVerified": false
-                    },
-                    "powerAdapterIncluded": false,
-                    "availability": "Merchant advertises InStock, more than five units and 1-3 working days within Germany; warehouse count and checkout not independently verified.",
-                    "purchaseTerms": "Merchant describes this CTO order as non-cancellable and non-returnable; not legal advice."
-                  }
-                ],
-                "retainedPriceRows": 74,
-                "retainedPricesReverified": false,
-                "modelsReverified": false,
-                "recipesReverified": false,
-                "unverified": [
-                  {
-                    "buildId": "mba-m4-16",
-                    "region": "EU",
-                    "status": "UNVERIFIED"
-                  },
-                  {
-                    "buildId": "mbp-m4-max-64",
-                    "region": "EU",
-                    "status": "UNVERIFIED"
-                  },
-                  {
-                    "buildId": "mbp-m4-pro-48",
-                    "region": "EU",
-                    "status": "UNVERIFIED"
-                  },
-                  {
-                    "buildId": "mbp-m5-max-128",
-                    "region": "EU",
-                    "status": "UNVERIFIED"
-                  },
-                  {
-                    "buildId": "mbp-m5-max-64",
-                    "region": "EU",
-                    "status": "UNVERIFIED"
-                  }
-                ],
-                "readerScope": {
-                  "directEURCountries": [
-                    "IE",
-                    "AT",
-                    "BE",
-                    "PT",
-                    "FI"
-                  ],
-                  "convertedEURCountries": [
-                    "SE",
-                    "DK",
-                    "CZ",
-                    "CH",
-                    "NO",
-                    "PL"
-                  ],
-                  "unchangedCountryOverrides": [
-                    "DE",
-                    "FR",
-                    "IT",
-                    "ES",
-                    "NL",
-                    "UK",
-                    "JP",
-                    "AU",
-                    "CA"
-                  ],
-                  "crossBorderDeliveryVerified": false,
-                  "destinationCheckoutTaxVerified": false,
-                  "confirmedRegionKeys": [
-                    "EU"
-                  ],
-                  "germanNationalOverrideReverified": false
-                },
-                "note": "Two unchanged EUR references were confirmed against German-market offers observed on 2026-10-31. This package does not reverify country-specific overrides, USD prices, other builds, models or recipes. German tax, shipping and advertised availability are not promises for other destinations. Devices exclude a power adapter. Existing catalog and price-observation dates retain their previous evidence."
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "retainedPriceRows": 74,
-    "retainedPricesReverified": false,
-    "modelsReverified": false,
-    "recipesReverified": false,
-    "unverified": [
-      {
-        "buildId": "mac-mini-m4-16",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $799 reference is unconfirmed. A different $1,058.99 CDW offer was backordered; no matching available $799 offer was established."
-      },
-      {
-        "buildId": "mac-studio-m3-ultra-256",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $7,999 reference has an unresolved CPU/storage purchase basis. The $10,095.99 CDW 28CPU/256GB/2TB offer is a distinct seller reference, not a like-for-like confirmation or global restock."
-      },
-      {
-        "buildId": "mac-studio-m3-ultra-512",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $14,199 reference remains dated 2026-07-28 and unconfirmed. B&H marked its exact 512GB/1TB item discontinued; other sellers and manufacturer-wide lifecycle remain unverified."
-      },
-      {
-        "buildId": "mac-studio-m3-ultra-512-x2",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $28,400 reference remains dated 2026-06-12 and unconfirmed. Matching current two-node availability and the required TB5 fabric total are missing; multiplying an old single-node price does not qualify a cluster."
-      },
-      {
-        "buildId": "mac-studio-m3-ultra-96",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $5,299 reference is unconfirmed. The CDW M3 Ultra 28CPU/96GB/1TB quote of $5,714.99 retains unresolved condition, destination and tax; a different current Apple generation is not a replacement quote."
-      },
-      {
-        "buildId": "mac-studio-m4-max-128",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $4,699 reference remains dated 2026-07-28 and unconfirmed. B&H marked its exact M4 Max 128GB/512GB item discontinued; other sellers and global lifecycle remain unverified."
-      },
-      {
-        "buildId": "mac-studio-m4-max-36",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "The retained $2,499 M4 Max reference is unconfirmed. CDW advertised a different $2,655.99 36GB/512GB reference on backorder; the $2,499 M5 recommendation is a different generation."
-      },
-      {
-        "buildId": "rtx-3060-12",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Exact complete-system offer qualifications remain unresolved. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      },
-      {
-        "buildId": "rtx-3090-24",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Single-PC 5699.99 representations agree; GPU condition, RAM-speed and premium-versus-budget basis remain unresolved. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      },
-      {
-        "buildId": "rtx-3090-96gb-ddr5",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Exact 96GB host/offer basis remains unresolved. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      },
-      {
-        "buildId": "rtx-3090-x4",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Shared-host EPYC/Threadripper/topology and stale offer basis remain unresolved. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      },
-      {
-        "buildId": "rtx-4090-128gb-ddr5",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Sold offer and exact 128GB host remain unqualified for current reuse. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      },
-      {
-        "buildId": "rtx-4090-24",
-        "region": "USD",
-        "status": "UNVERIFIED",
-        "note": "Current complete-system cash and host qualifications remain unresolved. Retained cell/date is not confirmed by the dual-3090 supplier reference."
-      }
-    ],
-    "deferred": [],
-    "readerScope": {
-      "confirmedRegionKeys": [
-        "USD"
-      ],
-      "confirmedCountry": "US",
-      "otherNationalOverridesReverified": false,
-      "convertedFallbacksReverified": false,
-      "destinationCheckoutTaxVerified": false,
-      "crossBorderDeliveryVerified": false,
-      "note": "Two selected US purchase references were observed on November 7. Existing national overrides and converted fallbacks are not freshly sourced domestic offers. Destination tax, physical stock and fulfilment remain unverified."
-    },
-    "retainedUnpricedBuildRows": 3,
-    "snapshotDateBasis": "Snapshot captured November 8. The selected offers were observed November 7. Snapshot date is not a new source observation, publication or checkout date.",
-    "note": "The original coverage describes the November 8, 2026 catalog. The later observation supplement applies only to the four M5 prices and the three M4 gaps. Four Apple US MacBook prices were unchanged on December 11, 2026. Only the four named M5 configurations were checked at those prices. The three M4 prices remain unverified. No other prices, local offers, exchange rates, models or recipes were refreshed.",
-    "observationSupplements": [
-      {
-        "scope": "partial-price-release",
-        "sourceObservationDate": "2026-12-11",
-        "catalogEvidenceThrough": "2026-09-24",
-        "updated": [],
-        "confirmed": [
-          {
-            "buildId": "mba-m5-16",
-            "region": "USD",
-            "price": 1299,
-            "currency": "USD",
-            "sourceCountry": "US",
-            "accessedAt": "2026-12-11",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-            "sourceSKU": null,
-            "sourceSelection": "macbook-air/13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
-            "seller": "Apple US",
-            "configuration": "13-inch Silver MacBook Air M5, 10-core CPU, 8-core GPU, 16 GB RAM, 512 GB SSD, with the included 40W Dynamic Power Adapter (60W maximum)",
-            "quantity": 1,
-            "scope": "complete-system",
-            "condition": "New",
-            "purchaseBasis": "Advertised one-time cash item price, unchanged",
-            "taxIncluded": false,
-            "taxBasis": "Before applicable US sales tax",
-            "shippingAdvertised": "Free standard shipping",
-            "availability": "Apple showed free delivery for an example ZIP code.",
-            "destinationEligibilityVerified": false,
-            "shippingChargesVerified": false,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "orderAcceptanceVerified": false,
-            "deliveryVerified": false
-          },
-          {
-            "buildId": "mbp-m5-max-128",
-            "region": "USD",
-            "price": 6999,
-            "currency": "USD",
-            "sourceCountry": "US",
-            "accessedAt": "2026-12-11",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage",
-            "sourceSKU": null,
-            "sourceSelection": "macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-128gb-memory-2tb-storage",
-            "seller": "Apple US",
-            "configuration": "16-inch Space Black MacBook Pro M5 Max, standard display, 18-core CPU, 40-core GPU, 128 GB RAM, 2 TB SSD, with the included 140W power adapter",
-            "quantity": 1,
-            "scope": "complete-system",
-            "condition": "New",
-            "purchaseBasis": "Advertised one-time cash item price, unchanged",
-            "taxIncluded": false,
-            "taxBasis": "Before applicable US sales tax",
-            "shippingAdvertised": "Free standard shipping",
-            "availability": "Apple estimated 11 to 12 weeks to ship to an example destination. This was not an immediate stock offer.",
-            "destinationEligibilityVerified": false,
-            "shippingChargesVerified": false,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "orderAcceptanceVerified": false,
-            "deliveryVerified": false
-          },
-          {
-            "buildId": "mbp-m5-max-64",
-            "region": "USD",
-            "price": 5099,
-            "currency": "USD",
-            "sourceCountry": "US",
-            "accessedAt": "2026-12-11",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-64gb-memory-2tb-storage",
-            "sourceSKU": null,
-            "sourceSelection": "macbook-pro/14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-40-core-gpu-64gb-memory-2tb-storage",
-            "seller": "Apple US",
-            "configuration": "14-inch Space Black MacBook Pro M5 Max, standard display, 18-core CPU, 40-core GPU, 64 GB RAM, 2 TB SSD, with the included 96W power adapter",
-            "quantity": 1,
-            "scope": "complete-system",
-            "condition": "New",
-            "purchaseBasis": "Advertised one-time cash item price, unchanged",
-            "taxIncluded": false,
-            "taxBasis": "Before applicable US sales tax",
-            "shippingAdvertised": "Free standard shipping",
-            "availability": "Apple showed free delivery from January 6 to 13 for an example ZIP code. This was not an immediate stock offer.",
-            "destinationEligibilityVerified": false,
-            "shippingChargesVerified": false,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "orderAcceptanceVerified": false,
-            "deliveryVerified": false
-          },
-          {
-            "buildId": "mbp-m5-pro-48",
-            "region": "USD",
-            "price": 3299,
-            "currency": "USD",
-            "sourceCountry": "US",
-            "accessedAt": "2026-12-11",
-            "sourceUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-48gb-memory-1tb-storage",
-            "sourceSKU": null,
-            "sourceSelection": "macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-48gb-memory-1tb-storage",
-            "seller": "Apple US",
-            "configuration": "14-inch Space Black MacBook Pro M5 Pro, standard display, 18-core CPU, 20-core GPU, 48 GB RAM, 1 TB SSD, with the included 96W power adapter",
-            "quantity": 1,
-            "scope": "complete-system",
-            "condition": "New",
-            "purchaseBasis": "Advertised one-time cash item price, unchanged",
-            "taxIncluded": false,
-            "taxBasis": "Before applicable US sales tax",
-            "shippingAdvertised": "Free standard shipping",
-            "availability": "Apple offered a Continue button and free shipping, not a destination stock check.",
-            "destinationEligibilityVerified": false,
-            "shippingChargesVerified": false,
-            "physicalStockVerified": false,
-            "checkoutVerified": false,
-            "orderAcceptanceVerified": false,
-            "deliveryVerified": false
-          }
-        ],
-        "unverified": [
-          {
-            "buildId": "mba-m4-16",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "No available new US offer verified for the 13-inch M4 Air with 16 GB and 512 GB. An M5 with 1 TB is not a match."
-          },
-          {
-            "buildId": "mbp-m4-max-64",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "No available new US offer verified for the 14-inch M4 Max with 64 GB and 1 TB. A replacement display and storage configuration was not established."
-          },
-          {
-            "buildId": "mbp-m4-pro-48",
-            "region": "USD",
-            "status": "UNVERIFIED",
-            "note": "No available new US offer verified for the 14-inch M4 Pro with 48 GB and 1 TB. The selected listings were sold out or unavailable."
-          }
-        ],
-        "note": "Four Apple US MacBook prices were unchanged on December 11, 2026. Only the four named M5 configurations were checked at those prices. The three M4 prices remain unverified. No other prices, local offers, exchange rates, models or recipes were refreshed."
-      }
-    ]
+    "observationCount": 9,
+    "binding": "3707ad1afd61b6be2c2ce834a310a5f67a45111e19bb98b573d0c00085751685"
   },
   "_catalogEvidenceThrough": "2026-09-24"
 }
